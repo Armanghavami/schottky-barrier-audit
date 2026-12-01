@@ -1,56 +1,81 @@
-# schottky-barrier-audit
+# When is an activation energy a Schottky barrier?
 
-Data and code for **"When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs"**
-(Arman Ghavami, 2026) and its companion paper. Both papers are in [`paper/`](paper/).
+**A band-gap test for published barrier pairs** · Arman Ghavami, 2026
 
-At one metal contact the electron and hole Schottky barriers must add up to the band gap of the channel. This
-repository holds the audit of every published electron–hole barrier pair we could find on channels of known gap,
-the rule for when an Arrhenius activation energy stops being the barrier, and the scripts behind every number and
-figure of both papers.
+Schottky barriers in nanowire and 2D transistors are usually read from Arrhenius plots: the current is measured at
+several temperatures, and the activation energy at the gate voltage taken as flat band is reported as the barrier.
+At one metal contact, the electron and hole barriers must add up to the band gap of the channel. That gives every
+published electron–hole pair a check that needs no device model. This repository holds the audit of every such pair
+we could find, the papers that report it, and everything needed to rerun each number.
+
+## Start here
+
+| | |
+| --- | --- |
+| **[Read the paper (8 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier.pdf)** | The finding, the rule, the audit and the measurements that would settle the open case. Start with this one. |
+| [Companion paper (40 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier_companion.pdf) | Full derivations, every audited pair, the validation against exact quantum transport and the complete Al/Ge analysis. |
+| [Pair calculator](web/barrier-pair-check.html) | A one-page calculator for the barrier sum. Download the file and open it in a browser. |
 
 ## Main results
 
-- **57 pairs from 16 studies (13 groups)** were tested. Of the **25 pairs read from activation energies**,
-  **24 fall 0.29–0.98 eV short of the gap**, in 10 of the 11 studies that report such pairs. Of the **32 pairs from
-  fits that include tunnelling**, 23 pass, 4 are borderline and 5 overshoot (all thin black phosphorus).
-- A second, blind extraction agrees within 0.02 eV on all 43 shared records; 40 of 43 verdicts agree.
-- The larger barrier of an ambipolar pair is read past the crossover of the two carriers. Eq. (3) of the short paper
-  (Eq. 12 of the companion) gives the shortfall and agrees with exact Schrödinger transport within 15 meV in 90 % of
-  1,280 cases. Run forward from the published geometry it explains the whole shortfall only behind a sub-nanometre
-  equivalent oxide, 19–69 % in nanowires and under 15 % on flakes behind thick SiO2.
+- **57 electron–hole pairs from 16 studies and 13 research groups** were tested against the band gap.
+- **Activation energies fail.** Of the 25 pairs read from Arrhenius plots, 24 fall 0.29–0.98 eV short of the gap,
+  in 10 of the 11 studies that report such pairs.
+- **Tunnelling fits mostly pass.** Of the 32 pairs from transfer-curve fits that include tunnelling, 23 pass,
+  4 are borderline and 5 overshoot (all on thin black phosphorus).
+- **The extraction is repeatable.** A second, blind extraction from the papers alone agrees within 0.02 eV on all 43
+  shared records, and 40 of 43 verdicts agree.
+- **A closed-form rule says when a reading stops being the barrier.** The larger barrier of an ambipolar pair is read
+  past the crossover of the two carriers. Eq. (3) of the paper gives the shortfall and agrees with exact Schrödinger
+  transport within 15 meV in 90 % of 1,280 cases.
+- **Gate-thinned tunnelling explains only part of it.** Run forward from each published geometry with nothing
+  fitted, the rule explains the whole shortfall only behind a sub-nanometre equivalent oxide, 19–69 % of it in
+  nanowires and under 15 % on flakes behind thick SiO₂.
 
-## Contents
+Our recommendation: report such values as effective activation energies unless the pair passes the barrier sum.
 
-| Folder | What it holds |
+## What is in this repository
+
+| Folder | Contents |
 | --- | --- |
-| `paper/` | The short paper and the companion paper (PDF) |
-| `database/` | The audit database. **`audit_db_v3.json` is the final version** used in the papers; see `database/README.md` |
-| `database/blind/` | The protocol (written before the second extraction), the blind extraction, its comparison and the search log of the expansion |
-| `data/` | Digitised Ea(V) and transfer curves of the Al/Ge devices (Section 4 of the companion) |
-| `sbdiag/` | Python package: barrier sum, off-point bound, detectors and the tunnelling correction, with tests |
-| `tool/` | Single-file version of the same checks (companion, Appendix G) |
-| `validation/` | Exact quantum transport, the 1,280-case sweep, model kink readings, 2D electrostatics, self-consistent Poisson–Boltzmann, the positive control |
-| `forward/` | The forward test from device geometry (short paper Section 5; companion Appendix I) and the top-contact 2D model |
-| `figures/` | Scripts and images of the audit figure (short paper Fig. 1) and the regime map (companion Fig. 2) |
-| `web/` | `barrier-pair-check.html`, a one-page calculator for the barrier sum; open it in a browser |
+| [`paper/`](paper/) | The paper and the companion paper (PDF) |
+| [`database/`](database/) | The audit database. `audit_db_v3.json` is the final version used in both papers; see its README |
+| [`database/blind/`](database/blind/) | The extraction protocol (fixed before the second extraction), the blind extraction, the comparison and the search log |
+| [`data/`](data/) | Activation energies and transfer curves of the Al/Ge devices, digitised from the published figures |
+| [`sbdiag/`](sbdiag/) | Python package that runs the checks on any reported pair, with tests |
+| [`tool/`](tool/) | Single-file version of the same checks (companion, Appendix G) |
+| [`validation/`](validation/) | Exact quantum transport, the 1,280-case sweep, model kink readings, 2D electrostatics and the positive control |
+| [`forward/`](forward/) | The forward test from device geometry (paper Section 5, companion Appendix I) |
+| [`figures/`](figures/) | The audit figure (paper Fig. 1) and the regime map (companion Fig. 2), with their scripts |
+| [`web/`](web/) | The one-page pair calculator |
 
-## Reproduce
+## Check a pair yourself
 
-Python 3.9 or later with `numpy` and `scipy`; `matplotlib` for the figures and `pytest` for the tests.
+```
+pip install numpy scipy
+python3 tool/sbdiag.py tool/examples/al_ge_device3_profile.json
+```
+
+Each example file shows the input format: the two readings, the gate voltages at which they were read, the band
+gap and, where known, the gate geometry. The script returns the barrier sum against the gap, the shortfall the rule
+predicts, and "cannot determine" where the data do not decide.
+
+## Reproduce the papers
+
+Python 3.9 or later with `numpy` and `scipy`, plus `matplotlib` for the figures and `pytest` for the tests.
 
 ```
 pip install numpy scipy matplotlib pytest
 
-# audit counts (Section 4 of the short paper, Section 3 of the companion)
+# audit counts (paper Section 4, companion Section 3)
 cd database && python3 merge_audit.py && python3 merge_blind.py && python3 merge_expansion.py && cd ..
 cat database/audit_stats_v3.txt          # 57 tested, 25 Arrhenius (24 fail short), 32 fitted
 
 # figures
-python3 figures/fig_audit.py             # short paper, Fig. 1
+python3 figures/fig_audit.py             # paper, Fig. 1
 python3 figures/fig_regime.py            # companion, Fig. 2
 
-# diagnostic tool and its tests
-python3 tool/sbdiag.py tool/examples/al_ge_device3_profile.json
+# tests of the diagnostic package
 cd sbdiag && python3 -m pytest -q && cd ..
 
 # validation and forward test (run from inside each folder)
@@ -58,26 +83,36 @@ cd validation && python3 posctrl.py && python3 tableE2.py && python3 invert_alge
 cd forward && python3 rule2d_check.py && python3 niu_sens.py && cd ..
 ```
 
-The long runs (`validation/sweep.py`, `validation/ambi_qm.py`, `validation/nw2d_pb.py`, `forward/contact2d.py`) take
-minutes to hours on one machine; their outputs are included as JSON next to each script.
+The long runs (`validation/sweep.py`, `validation/ambi_qm.py`, `validation/nw2d_pb.py`, `forward/contact2d.py`)
+take minutes to hours on one machine; their outputs are included as JSON next to each script.
 
-## Counting rules
+## How pairs are counted
 
-A *pair* is one contact type on one channel (material and thickness or diameter) in one study. A pair passes if its
+A pair is one contact type on one channel (material and thickness or diameter) in one study. A pair passes if its
 sum lies within 0.1 eV of the gap range, is borderline up to 0.2 eV, and fails beyond that. Groups are counted by
-principal investigator: devices from the same group at two institutions count once. The full protocol is in
-`database/blind/protocol.md`.
+principal investigator, so devices from one group at two institutions count once. The full protocol is in
+[`database/blind/protocol.md`](database/blind/protocol.md).
 
-## Use of AI tools
+## Corrections
 
-The author used AI tools (Claude, Anthropic) for literature search and data extraction, for writing and running the
-analysis code, and for drafting and editing the text. The author directed the work and takes full responsibility
-for the content. Both extractions of the database were AI-assisted.
+If you are an author of an audited study and a value is misread, please open an issue with the correct value and
+where it appears in your paper. Corrections will be credited and the counts updated.
 
-## Licence and citation
+## Citation
 
-Code: MIT (`LICENSE`). Database, digitised data, figures and papers: CC BY 4.0 (`LICENSE-DATA.md`). Please cite the
-paper as given in `CITATION.cff`, and the original studies whose values you use.
+```
+@misc{Ghavami2026barrier,
+  author       = {Arman Ghavami},
+  title        = {When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Armanghavami/schottky-barrier-audit}},
+  note         = {Preprint, with a companion paper}
+}
+```
 
-Questions and corrections: please open an issue. If you are an author of one of the audited studies and a value is
-misread, an issue with the correct value and its location in your paper is very welcome.
+Please also cite the original studies whose values you use. Citation metadata is in [`CITATION.cff`](CITATION.cff).
+
+## Licence
+
+Code: MIT ([`LICENSE`](LICENSE)). Database, digitised data, figures and papers: CC BY 4.0
+([`LICENSE-DATA.md`](LICENSE-DATA.md)).
