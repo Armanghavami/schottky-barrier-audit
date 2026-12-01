@@ -1,0 +1,39 @@
+tested pairs 41; studies 14 (by reference); groups 12
+ALL tested: {'fail short': 16, 'pass': 16, 'fail over': 5, 'borderline': 4}
+method AK: n=15 {'fail short': 14, 'pass': 1} deltas [-0.979, -0.974, -0.959, -0.915, -0.823, -0.809, -0.78, -0.724, -0.69, -0.599, -0.572, -0.56, -0.432, -0.31, 0.0]
+method AX: n=2 {'fail short': 2} deltas [-0.49, -0.29]
+method FIT: n=24 {'pass': 15, 'fail over': 5, 'borderline': 4} deltas [-0.08, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.032, 0.033, 0.07, 0.093, 0.105, 0.117, 0.117, 0.122, 0.216, 0.238, 0.271, 0.283, 0.377]
+ARRHENIUS (AK+AX): {'fail short': 16, 'pass': 1}
+FIT: {'pass': 15, 'fail over': 5, 'borderline': 4}
+family group IV: n=3 {'fail short': 3}
+family TMD: n=19 {'fail short': 9, 'pass': 10}
+family other 2D: n=1 {'fail short': 1}
+family CNT: n=3 {'fail short': 3}
+family BP: n=15 {'fail over': 5, 'borderline': 4, 'pass': 6}
+BY STUDY:
+  [1] Behrle/TU Wien Al/Ge NW (worked case): 1 pairs ['AK'] {'fail short': 1} -> all fail; group TU Wien (Weber)
+  [40] Behrle thesis Al/Si NW: 1 pairs ['AK'] {'fail short': 1} -> all fail; group TU Wien (Weber)
+  [40] Behrle thesis Al/SiGe NW: 1 pairs ['AK'] {'fail short': 1} -> all fail; group TU Wien (Weber)
+  [37] Zhou 2023 graphene/WSe2: 1 pairs ['AK'] {'fail short': 1} -> all fail; group Xu (CUHK)
+  [38] Jang 2022 SnSe2/MoS2: 1 pairs ['AK'] {'pass': 1} -> all pass; group Hwang (KIST)
+  [39] Tunga 2023 MoTe2 2-4L compact-model fit: 3 pairs ['FIT'] {'pass': 3} -> all pass; group Zhu/Rakheja (UIUC)
+  [46] Mleczko 2019 six metals MoTe2: 6 pairs ['FIT'] {'pass': 6} -> all pass; group Pop (Stanford)
+  [47] Wang J. 2019 Adv Sci: 7 pairs ['AK'] {'fail short': 7} -> all fail; group He (NCNST Beijing)
+  [50] Pradhan 2018 Sci Rep: 1 pairs ['AK'] {'fail short': 1} -> all fail; group Balicas (NHMFL)
+  [51] Niu 2025 Adv Mater: 1 pairs ['AX'] {'fail short': 1} -> all fail; group Ye (Purdue)
+  [53] Gangavarapu 2017 IEEE TED: 1 pairs ['AX'] {'fail short': 1} -> all fail; group Naik (IISc)
+  [54] Pacheco-Sanchez 2022 JAP: 2 pairs ['AK'] {'fail short': 2} -> all fail; group Jimenez (UAB) / data Zaumseil
+  [16] Penumatcha 2015 Nat Commun: 13 pairs ['FIT'] {'fail over': 4, 'borderline': 4, 'pass': 5} -> mixed; group Appenzeller (Purdue)
+  [43] Yan 2017 Chin Phys Lett: 1 pairs ['FIT'] {'fail over': 1} -> all fail; group Chen J.-H. (Peking)
+  [52] Wang C.-H. 2018 Nano Lett: 1 pairs ['FIT'] {'pass': 1} -> all pass; group Pop (Stanford)
+study verdicts: {'mixed': 1, 'all fail': 10, 'all pass': 4}
+studies with Arrhenius pairs: 10 of which all fail: 9
+independent groups with failing Arrhenius pairs: 7 ['Balicas (NHMFL)', 'He (NCNST Beijing)', 'Jimenez (UAB) / data Zaumseil', 'Naik (IISc)', 'TU Wien (Weber)', 'Xu (CUHK)', 'Ye (Purdue)']
+verdict_tight: ALL {'fail short': 16, 'pass': 13, 'borderline': 7, 'fail over': 5} | ARR {'fail short': 16, 'pass': 1} | FIT {'pass': 12, 'borderline': 7, 'fail over': 5}
+verdict_loose: ALL {'fail short': 16, 'pass': 20, 'fail over': 3, 'borderline': 2} | ARR {'fail short': 16, 'pass': 1} | FIT {'pass': 19, 'fail over': 3, 'borderline': 2}
+fail-short pairs: smaller reading median 0.067, range -0.045-0.240; larger reading median 0.137 range 0.039-0.341
+pass pairs: smaller median 0.390 range 0.025-0.590; larger median 0.490 range 0.300-0.780
+fail-short with smaller reading < 0.1 eV: 12 of 16; pass with smaller < 0.1: 1 of 16
+larger reading below Eg/2-0.05 (impossible for two barriers): 16 of 41 tested; among fail-short 16 of 16; among pass 0
+fail-over pairs: 5, all fits: True; deltas [0.216, 0.238, 0.271, 0.283, 0.377]
+FLAT BAND: {'fail': 5, 'not reported': 35, 'separate fit parameters': 3, 'authors: the two kinks cannot share a flat band': 7, 'figure only': 1}

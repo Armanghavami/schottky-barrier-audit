@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this database or code, please cite the paper below."
+title: "schottky-barrier-audit: data and code for 'When is an activation energy a Schottky barrier?'"
+type: software
+authors:
+  - family-names: Ghavami
+    given-names: Arman
+    affiliation: "Independent researcher, Vienna, Austria"
+version: 1.0.0
+date-released: 2026-12-01
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Armanghavami/schottky-barrier-audit"
+keywords:
+  - Schottky barrier
+  - activation energy
+  - ambipolar transistor
+  - reconfigurable transistor
+  - 2D materials
+  - nanowire
+preferred-citation:
+  type: article
+  title: "When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs"
+  authors:
+    - family-names: Ghavami
+      given-names: Arman
+      affiliation: "Independent researcher, Vienna, Austria"
+  year: 2026
+  notes: "Preprint, with a companion paper (full version)."

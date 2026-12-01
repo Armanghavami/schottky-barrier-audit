@@ -1,0 +1,42 @@
+ref,channel,contact,method,delta,sigma,verdict,margin_sigma,p_verdict_class,gap_reduction_needed,gap_reduction_share
+[1],Ge NW 35 nm,Al,AK,-0.31,0.082,fail short,1.3,0.91,0.21,0.33
+[40],Si NW,Al,AK,-0.56,0.035,fail short,10.4,1.0,0.46,0.41
+[40],Si0.5Ge0.5 NW,Al,AK,-0.599,0.035,fail short,11.5,1.0,0.5,0.53
+[37],WSe2 6.2 nm,multilayer graphene,AK,-0.979,0.035,fail short,22.5,1.0,0.88,0.7
+[38],MoS2 multilayer,Cl-doped SnSe2,AK,0.0,0.035,pass,2.9,0.996,,
+[39],MoTe2 2L,metal,FIT,0.01,0.035,pass,2.6,0.995,,
+[39],MoTe2 3L,metal,FIT,0.0,0.035,pass,2.9,0.996,,
+[39],MoTe2 4L,metal,FIT,0.0,0.035,pass,2.9,0.996,,
+[46],MoTe2 multilayer,Ag,FIT,-0.08,0.035,pass,0.6,0.718,,
+[46],MoTe2 multilayer,Ti,FIT,0.0,0.035,pass,2.9,0.996,,
+[46],MoTe2 multilayer,Cr,FIT,0.0,0.035,pass,2.9,0.996,,
+[46],MoTe2 multilayer,Au,FIT,0.0,0.035,pass,2.9,0.996,,
+[46],MoTe2 multilayer,Ni,FIT,0.07,0.035,pass,0.9,0.807,,
+[46],MoTe2 multilayer,Pt,FIT,0.0,0.035,pass,2.9,0.996,,
+[47],MoTe2 few-layer,Cr/Au,AK,-0.572,0.047,fail short,7.9,1.0,0.47,0.47
+[47],MoTe2 few-layer,graphene,AK,-0.724,0.047,fail short,11.2,1.0,0.62,0.62
+[47],MoTe2 few-layer,graphene/Cr,AK,-0.809,0.047,fail short,13.0,1.0,0.71,0.71
+[47],MoTe2 1L,Pd/Au,AK,-0.823,0.047,fail short,13.3,1.0,0.72,0.54
+[47],MoTe2 1L,graphene/Pd,AK,-0.915,0.047,fail short,15.2,1.0,0.82,0.6
+[47],MoTe2 1L on hBN,Pd/Au,AK,-0.69,0.047,fail short,10.4,1.0,0.59,0.44
+[47],MoTe2 1L on hBN,graphene/Pd,AK,-0.959,0.047,fail short,16.2,1.0,0.86,0.64
+[50],ReSe2 10L (6.7 nm),Cr/Au,AK,-0.974,0.035,fail short,22.3,1.0,0.87,0.68
+[51],Te ~6 nm,Ni (NiTe_x),AX,-0.29,0.047,fail short,1.9,0.972,0.19,0.45
+[53],SWCNT d~1.4 nm,few-layer graphene,AX,-0.49,0.047,fail short,6.2,1.0,0.39,0.68
+[54],"SWCNT network d1 (6,5)-rich 0.76 nm",not stated,AK,-0.78,0.073,fail short,7.9,1.0,0.68,0.62
+[54],SWCNT network d2 0.76-1.31 nm,not stated,AK,-0.432,0.073,fail short,3.2,0.999,0.33,0.35
+[16],BP 4 nm,Pd,FIT,0.377,0.056,fail over,3.2,0.999,,
+[16],BP 6 nm,Pd,FIT,0.283,0.052,fail over,1.6,0.945,,
+[16],BP 7 nm,Pd,FIT,0.117,0.052,borderline,0.3,0.573,,
+[16],BP 8 nm,Pd,FIT,0.117,0.052,borderline,0.3,0.573,,
+[16],BP 11 nm,Pd,FIT,0.122,0.052,borderline,0.4,0.597,,
+[16],BP 12 nm,Pd,FIT,0.0,0.052,pass,1.9,0.946,,
+[16],BP 5 nm,permalloy,FIT,0.216,0.055,fail over,0.3,0.614,,
+[16],BP 6 nm,permalloy,FIT,0.093,0.053,pass,0.1,0.552,,
+[16],BP 6.5 nm,permalloy,FIT,0.271,0.052,fail over,1.4,0.914,,
+[16],BP 7.25 nm,permalloy,FIT,0.105,0.053,borderline,0.1,0.501,,
+[16],BP 8 nm,permalloy,FIT,0.032,0.063,pass,1.1,0.839,,
+[16],BP 9 nm,permalloy,FIT,0.033,0.052,pass,1.3,0.896,,
+[16],BP 12 nm,permalloy,FIT,0.0,0.052,pass,1.9,0.945,,
+[43],"BP 10 nm, hBN",Cr/Au,FIT,0.238,0.052,fail over,0.7,0.768,,
+[52],BP 4.5-6.5 nm,Sc,FIT,0.0,0.052,pass,1.9,0.943,,

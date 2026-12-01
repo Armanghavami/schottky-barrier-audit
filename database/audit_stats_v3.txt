@@ -1,0 +1,21 @@
+NEW Si NW ~40 nm, SiO2 shell 0.2 0.16 0.36 [1.1, 1.14] -0.74 fail short
+NEW Si NW ~40 nm, SiO2+Al2O3 shell 0.321 0.247 0.568 [1.1, 1.14] -0.532 fail short
+NEW MoTe2 8.9 nm 0.12237 0.05509 0.177 [0.88, 1.0] -0.703 fail short
+NEW MoTe2 9.4 nm 0.18629 0.11397 0.3 [0.88, 1.0] -0.58 fail short
+NEW MoTe2 6.2 nm 0.2866 0.17515 0.462 [0.88, 1.0] -0.418 fail short
+tested 57 studies 16 groups 14
+ARR 25 {'fail short': 24, 'pass': 1} | FIT 32 {'pass': 23, 'fail over': 5, 'borderline': 4}
+  group IV  ARR 7 {'fail short': 7} | FIT 1 {'pass': 1}
+  TMD       ARR 14 {'fail short': 13, 'pass': 1} | FIT 16 {'pass': 16}
+  other 2D  ARR 1 {'fail short': 1} | FIT 0 {}
+  CNT       ARR 3 {'fail short': 3} | FIT 0 {}
+  BP        ARR 0 {} | FIT 15 {'fail over': 5, 'borderline': 4, 'pass': 6}
+fail-short deltas -0.979 -0.29
+studies with ARR pairs 11 with failing 10 ['[1]', '[37]', '[40]', '[47]', '[50]', '[51]', '[53]', '[54]', '[63]', '[64]']
+groups with failing ARR ['Balicas (NHMFL)', 'Georgiev (HZDR)', 'He (NCNST Beijing)', 'Jimenez (UAB) / data Weber group (NaMLab Dresden)', 'Jimenez (UAB) / data Zaumseil', 'Naik (IISc)', 'TU Wien (Weber)', 'Xu (CUHK)', 'Ye (Purdue)']
+larger<Eg/2-0.05 among fail 24 of 24
+smaller median 0.078 n<0.1 15 larger median 0.162 max 0.347
+pass medians 0.33 0.5075000000000001
+tight ARR {'fail short': 24, 'pass': 1} loose ARR {'fail short': 24, 'pass': 1}
+P>=0.97: 23 of 24
+gap reduction needed eV 0.19 0.88 share 0.33 0.71

@@ -1,0 +1,140 @@
+[
+ {
+  "tox": 5.0,
+  "dpsi_gate": 0.3,
+  "dpsi_actual": 0.3,
+  "T_shift": 0.001,
+  "exact_sc": 0.457,
+  "exact_laplace": 0.451,
+  "charge_effect": 0.006,
+  "wkb_general_sc": 0.472,
+  "wkb_minus_exact": 0.016,
+  "lam_eq8": 12.0,
+  "eq12_eq8": 0.491,
+  "eq12_eq8_minus_exact": 0.034,
+  "eq12_2Dlam": [
+   0.461,
+   0.473
+  ],
+  "eq12_2D_minus_exact": [
+   0.004,
+   0.016
+  ],
+  "lam_eff_sc": 7.9
+ },
+ {
+  "tox": 5.0,
+  "dpsi_gate": 0.45,
+  "dpsi_actual": 0.427,
+  "T_shift": 0.025,
+  "exact_sc": 0.371,
+  "exact_laplace": 0.37,
+  "charge_effect": 0.001,
+  "wkb_general_sc": 0.392,
+  "wkb_minus_exact": 0.021,
+  "lam_eq8": 12.0,
+  "eq12_eq8": 0.451,
+  "eq12_eq8_minus_exact": 0.08,
+  "eq12_2Dlam": [
+   0.401,
+   0.421
+  ],
+  "eq12_2D_minus_exact": [
+   0.031,
+   0.05
+  ],
+  "lam_eff_sc": 6.8
+ },
+ {
+  "tox": 13.5,
+  "dpsi_gate": 0.3,
+  "dpsi_actual": 0.299,
+  "T_shift": 0.001,
+  "exact_sc": 0.505,
+  "exact_laplace": 0.494,
+  "charge_effect": 0.011,
+  "wkb_general_sc": 0.512,
+  "wkb_minus_exact": 0.008,
+  "lam_eq8": 15.2,
+  "eq12_eq8": 0.506,
+  "eq12_eq8_minus_exact": 0.001,
+  "eq12_2Dlam": [
+   0.504,
+   0.506
+  ],
+  "eq12_2D_minus_exact": [
+   -0.001,
+   0.001
+  ],
+  "lam_eff_sc": 14.9
+ },
+ {
+  "tox": 13.5,
+  "dpsi_gate": 0.45,
+  "dpsi_actual": 0.421,
+  "T_shift": 0.029,
+  "exact_sc": 0.449,
+  "exact_laplace": 0.445,
+  "charge_effect": 0.004,
+  "wkb_general_sc": 0.467,
+  "wkb_minus_exact": 0.017,
+  "lam_eq8": 15.2,
+  "eq12_eq8": 0.477,
+  "eq12_eq8_minus_exact": 0.028,
+  "eq12_2Dlam": [
+   0.473,
+   0.476
+  ],
+  "eq12_2D_minus_exact": [
+   0.024,
+   0.027
+  ],
+  "lam_eff_sc": 11.6
+ },
+ {
+  "tox": 20.0,
+  "dpsi_gate": 0.3,
+  "dpsi_actual": 0.299,
+  "T_shift": 0.002,
+  "exact_sc": 0.519,
+  "exact_laplace": 0.506,
+  "charge_effect": 0.013,
+  "wkb_general_sc": 0.523,
+  "wkb_minus_exact": 0.004,
+  "lam_eq8": 16.9,
+  "eq12_eq8": 0.511,
+  "eq12_eq8_minus_exact": -0.008,
+  "eq12_2Dlam": [
+   0.513,
+   0.514
+  ],
+  "eq12_2D_minus_exact": [
+   -0.006,
+   -0.005
+  ],
+  "lam_eff_sc": 19.8
+ },
+ {
+  "tox": 20.0,
+  "dpsi_gate": 0.45,
+  "dpsi_actual": 0.418,
+  "T_shift": 0.031,
+  "exact_sc": 0.471,
+  "exact_laplace": 0.466,
+  "charge_effect": 0.006,
+  "wkb_general_sc": 0.485,
+  "wkb_minus_exact": 0.014,
+  "lam_eq8": 16.9,
+  "eq12_eq8": 0.486,
+  "eq12_eq8_minus_exact": 0.015,
+  "eq12_2Dlam": [
+   0.489,
+   0.491
+  ],
+  "eq12_2D_minus_exact": [
+   0.018,
+   0.02
+  ],
+  "lam_eff_sc": 14.2
+ }
+]

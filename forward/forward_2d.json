@@ -1,0 +1,62 @@
+[
+ {
+  "case": "Wang J. 2019 MoTe2 few-layer, Cr/Au, 300 nm SiO2",
+  "lam_planar": 70.7,
+  "true_pair": [
+   0.122,
+   0.877
+  ],
+  "pred_read_n": 0.10313806950858498,
+  "pred_read_p": 0.8487713328393144,
+  "pred_shortfall": 0.048090597652100664,
+  "obs_shortfall": 0.6716
+ },
+ {
+  "case": "Wang J. 2019 MoTe2 1L, Pd/Au, 300 nm SiO2",
+  "lam_planar": 26.5,
+  "true_pair": [
+   0.111,
+   0.989
+  ],
+  "pred_read_n": 0.0807695991624317,
+  "pred_read_p": 0.9151608539683033,
+  "pred_shortfall": 0.10406954686926517,
+  "obs_shortfall": 0.8225000000000001
+ },
+ {
+  "case": "Pradhan 2018 ReSe2 6.7 nm, Cr/Au, 285 nm SiO2",
+  "lam_planar": 79.8,
+  "true_pair": [
+   0.016,
+   1.174
+  ],
+  "pred_read_n": null,
+  "pred_read_p": 1.138279336325147,
+  "pred_shortfall": null,
+  "obs_shortfall": 0.974
+ },
+ {
+  "case": "Kamalakar 2015 BP ~5 nm, TiO2/Co, 285 nm SiO2",
+  "lam_planar": 60.4,
+  "true_pair": [
+   0.4,
+   0.05
+  ],
+  "pred_read_n": 0.3598123078120209,
+  "pred_read_p": 0.03093774707053523,
+  "pred_shortfall": 0.059249945117443914,
+  "obs_shortfall": 0.2
+ },
+ {
+  "case": "Niu 2025 Te ~6 nm, NiTe_x, TiOx gate EOT 0.88 nm",
+  "lam_planar": 5.6,
+  "true_pair": [
+   0.328,
+   0.022
+  ],
+  "pred_read_n": 0.07911523537799903,
+  "pred_read_p": -0.005563064229044027,
+  "pred_shortfall": 0.27644782885104496,
+  "obs_shortfall": 0.28959999999999997
+ }
+]

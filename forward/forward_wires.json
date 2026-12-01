@@ -1,0 +1,106 @@
+[
+ {
+  "case": "Al/Ge NW 35 nm, 13.5 nm Al2O3 (worked case [1])",
+  "lam_eq8": 15.2,
+  "alpha": 0.13,
+  "true_pair": [
+   0.585,
+   0.075
+  ],
+  "pred_read_n": 0.41460005682979234,
+  "pred_read_p": 0.0266626803936814,
+  "pred_shortfall": 0.21873726277652628,
+  "obs_shortfall": 0.315
+ },
+ {
+  "case": "Al/Ge NW 35 nm, 13.5 nm Al2O3 (worked case [1])",
+  "lam_eq8": 15.2,
+  "alpha": 0.3,
+  "true_pair": [
+   0.585,
+   0.075
+  ],
+  "pred_read_n": 0.41460005682979234,
+  "pred_read_p": 0.0266626803936814,
+  "pred_shortfall": 0.21873726277652628,
+  "obs_shortfall": 0.315
+ },
+ {
+  "case": "Al/Ge NW 20 nm, 22 nm Al2O3 global gate (MSc thesis [60])",
+  "lam_eq8": 11.3,
+  "alpha": 0.13,
+  "true_pair": [
+   0.67,
+   0.0
+  ],
+  "pred_read_n": 0.41139351050103395,
+  "pred_read_p": -0.019668273959722173,
+  "pred_shortfall": 0.27827476345868823,
+  "obs_shortfall": 0.5800000000000001
+ },
+ {
+  "case": "Al/Ge NW 20 nm, 22 nm Al2O3 global gate (MSc thesis [60])",
+  "lam_eq8": 11.3,
+  "alpha": 0.3,
+  "true_pair": [
+   0.67,
+   0.0
+  ],
+  "pred_read_n": 0.41139351050103395,
+  "pred_read_p": -0.019668273959722173,
+  "pred_shortfall": 0.27827476345868823,
+  "obs_shortfall": 0.5800000000000001
+ },
+ {
+  "case": "Al/Si NW 70 nm, 9 nm SiO2 ([40])",
+  "lam_eq8": 27.0,
+  "alpha": 0.13,
+  "true_pair": [
+   0.88,
+   0.24
+  ],
+  "pred_read_n": 0.787534198475689,
+  "pred_read_p": 0.22283696274976186,
+  "pred_shortfall": 0.10962883877454921,
+  "obs_shortfall": 0.5800000000000001
+ },
+ {
+  "case": "Al/Si NW 70 nm, 9 nm SiO2 ([40])",
+  "lam_eq8": 27.0,
+  "alpha": 0.3,
+  "true_pair": [
+   0.88,
+   0.24
+  ],
+  "pred_read_n": 0.7875341984756884,
+  "pred_read_p": 0.22283696274976186,
+  "pred_shortfall": 0.10962883877454987,
+  "obs_shortfall": 0.5800000000000001
+ },
+ {
+  "case": "Al/Si0.5Ge0.5 NW 50 nm, 10.5 nm Al2O3 ([40])",
+  "lam_eq8": 18.1,
+  "alpha": 0.13,
+  "true_pair": [
+   0.143,
+   0.807
+  ],
+  "pred_read_n": 0.09515082683924003,
+  "pred_read_p": 0.6904193520270122,
+  "pred_shortfall": 0.1644298211337477,
+  "obs_shortfall": 0.649
+ },
+ {
+  "case": "Al/Si0.5Ge0.5 NW 50 nm, 10.5 nm Al2O3 ([40])",
+  "lam_eq8": 18.1,
+  "alpha": 0.3,
+  "true_pair": [
+   0.143,
+   0.807
+  ],
+  "pred_read_n": 0.09515082683924003,
+  "pred_read_p": 0.6904193520270122,
+  "pred_shortfall": 0.1644298211337477,
+  "obs_shortfall": 0.649
+ }
+]

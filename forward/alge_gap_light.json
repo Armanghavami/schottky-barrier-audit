@@ -1,0 +1,28 @@
+{
+ "deficit_exp_at_geometry_15.2nm": 0.09373607418555924,
+ "lam_needed_nm": 3.4118908803238246,
+ "parabolic_width_needed_nm": 10.227280096909562,
+ "volume_charge_needed_cm3": 7.321407505143362e+18,
+ "interface_field_V_per_cm": 846754.945395193,
+ "equivalent_sheet_charge_cm2": 7487808525871.698,
+ "deficit_if_donors_1e+17": {
+  "width_nm": 87.50995092337634,
+  "deficit_eV": 0.03785317619074596
+ },
+ "deficit_if_donors_1e+18": {
+  "width_nm": 27.67307628474242,
+  "deficit_eV": 0.11525260184661745
+ },
+ "deficit_if_donors_3e+18": {
+  "width_nm": 15.977058042301087,
+  "deficit_eV": 0.2133182679798862
+ },
+ "deficit_if_donors_1e+19": {
+  "width_nm": 8.750995092337634,
+  "deficit_eV": 0.33872922034494657
+ },
+ "deficit_if_donors_3e+19": {
+  "width_nm": 5.052389372238227,
+  "deficit_eV": 0.39545574046653686
+ }
+}

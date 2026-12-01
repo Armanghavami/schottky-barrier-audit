@@ -1,0 +1,281 @@
+{
+ "family": "group-IV",
+ "pairs": [
+  {
+   "study_id": "10.1002/aelm.202200567",
+   "year": 2022,
+   "first_author": "Böckle, R.",
+   "group_PI": "W. M. Weber (corresponding) / M. Sistani, Institute of Solid State Electronics, TU Wien",
+   "title": "Reconfigurable Complementary and Combinational Logic Based on Monolithic and Single-Crystalline Al-Si Heterostructures (Adv. Electron. Mater. 2022)",
+   "access_url": "https://repositum.tuwien.at/bitstream/20.500.12708/123546/1/Boeckle-2022-Advanced%20Electronic%20Materials-vor.pdf",
+   "channel_material": "intrinsic VLS-grown Si nanowire (<112>/<111>), Al-Si-Al heterostructure",
+   "channel_dimension": "dNW ~ 80 nm (paper); the companion diploma thesis (Bazikova 2025) gives dNW ~ 71 nm Si core inside a 9 nm thermal SiO2 shell",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature (Si, 300 K); the wire is too thick for confinement",
+   "contact_metal": "single-crystalline Al formed by thermal Al-Si exchange (774 K)",
+   "device_geometry": "Paper: three-top-gate RFET (Ti/Au gates on thermal SiO2 shell). eSBH device per companion thesis (Sec. 4.1.1, Fig. 4.3/4.4): back-gated SBFET, p-Si substrate gate, 100 nm SiO2 plus 9 nm SiO2 shell, Si segment LSi = 2.3 um",
+   "extraction_method": "Arrhenius, 3D thermionic emission ln(J/T^2) vs 1/T, read at fixed gate voltage in the on-states (VBG = +40 V for electrons, -40 V for holes per the companion thesis); the paper only says 'at different biases' (details in SI, not read)",
+   "phi_n_eV": 0.119,
+   "phi_p_eV": 0.082,
+   "VFB_n_V": 40,
+   "VFB_p_V": -40,
+   "T_range_K": "295-400 (companion thesis method section)",
+   "Vds_V": "not stated in paper; thesis band sketch at VD = 1 V",
+   "subthreshold_swing": "RFET: S = 216 mV/dec (n) and 366 mV/dec (p), room temperature (paper text)",
+   "Ea_at_current_minimum_eV": "> 0.56 (thesis Fig. 4.4b: value near VBG = 0 'significantly exceeds' Eg/2; figure only; thesis calls it unreliable because of very low current)",
+   "independent_measurement": null,
+   "where_in_paper": "paper p. 3 (results text, after on-current discussion); same numbers in Bazikova 2025 thesis Sec. 4.1.1.2, Fig. 4.4b",
+   "value_source": "text",
+   "confidence": "high for the numbers as stated; low as barrier heights (on-state values at |VBG| = 40 V, not flat-band)",
+   "notes": "Quote: 'Analyzing the effective Schottky barrier heights (eSBHs) of the proposed material system at different biases, reveals 119 meV for electron injection and 82 meV for hole injection, indicating substantial barriers for both polarities'. The thesis gives the gate voltages. These are strongly gated on-state activation energies: their sum (0.20 eV) means nothing against Eg. Authors use them only to explain the n/p on-current symmetry. Same NW material family as the Behrle 2024 thesis Al/Si entry already in the DB: check for overlapping devices."
+  },
+  {
+   "study_id": "hdl:20.500.12708/216189 (TU Wien diploma thesis)",
+   "year": 2025,
+   "first_author": "Bazikova, M.",
+   "group_PI": "M. Sistani (advisor) / W. M. Weber, TU Wien",
+   "title": "Reconfigurable Schottky barrier FETs and their logic gates based on Si-nanowires with Al contacts",
+   "access_url": "https://repositum.tuwien.at/bitstream/20.500.12708/216189/1/Bazikova%20Martina%20-%202025%20-%20Reconfigurable%20Schottky%20barrier%20FETs%20and%20their%20logic...pdf",
+   "channel_material": "intrinsic VLS Si nanowire, <112>",
+   "channel_dimension": "dNW ~ 71 nm, 9 nm SiO2 shell",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature (thesis compares with Eg/2 = 0.56 eV)",
+   "contact_metal": "single-crystalline Al (Al-Si exchange)",
+   "device_geometry": "Single top-gate SBFET: omega-shaped Ti(10 nm)/Au(100 nm) gate covering the whole Si segment and both junctions, 9 nm SiO2 gate dielectric, |VTG| <= 5 V, no back-gate bias; Si segment length not recorded for this device (the back-gated device in Fig. 4.3 has LSi = 2.3 um on 100 nm SiO2)",
+   "extraction_method": "Arrhenius on output characteristics, 3D TE J = A* T^2 exp(-Ea/kT), Ea fitted to VDS = 0 V at each VTG (Sec. 3.2.6), read at fixed on-state gate voltages",
+   "phi_n_eV": 0.14,
+   "phi_p_eV": 0.05,
+   "VFB_n_V": 5,
+   "VFB_p_V": -5,
+   "T_range_K": "295-400 (steps of 25-30 K)",
+   "Vds_V": "Ea fitted to VDS = 0 V; colour map over VDS = -2 to +2 V",
+   "subthreshold_swing": "not given for this SBFET (RFET: S_p = 299, S_n = 324 mV/dec, room temperature)",
+   "Ea_at_current_minimum_eV": "0.55 at the off point, about VTG = 0 V (text: 'the highest point of the barrier for both charge carriers ... is 550 meV, which is roughly half of the Si bandgap, where Eg/2 = 560 meV')",
+   "independent_measurement": null,
+   "where_in_paper": "Sec. 4.1.2.3 'Activation Energy', Fig. 4.9a (eSBH vs VTG) and Fig. 4.9b (Ea colour map); back-gated values in Sec. 4.1.1.2, Fig. 4.4b",
+   "value_source": "text",
+   "confidence": "high for the numbers as stated; low as barrier heights (on-state values at |VTG| = 5 V)",
+   "notes": "Quote: 'The eSBH at -5 V, which corresponds to dominating hole transport, is 50 meV. The eSBH at 5 V, which corresponds to dominating electron transport, is slightly higher at 140 meV.' The author reads the 0.55 eV off-point maximum as proof of mid-gap pinning (= Eg/2), which is the off-point check. The Fig. 4.9b colour map has its symmetry axis at VTG ~ 1 V, where Ea is 'nearly Eg/2', and Ea ~ 10 meV at VTG = +-5 V. Back-gated device (Fig. 4.4b): 119 meV (VBG = +40 V) and 82 meV (VBG = -40 V), the same numbers as Bockle 2022 (same dataset; do not double count). The thesis states 'Eg (Si) = 0.6 eV' in one sentence, a typo for Eg/2."
+  },
+  {
+   "study_id": "hdl:20.500.12708/212809 (TU Wien PhD thesis, Jan 2025)",
+   "year": 2025,
+   "first_author": "Wind, L.",
+   "group_PI": "W. M. Weber (supervisor), TU Wien",
+   "title": "Si to SiGe Heterostructure Transistors for Reconfigurable Circuits and Functionality Enhancement via Ferroelectric Gating",
+   "access_url": "https://repositum.tuwien.at/bitstream/20.500.12708/212809/1/Wind%20Lukas%20-%202025%20-%20Si%20to%20SiGe%20heterostructure%20transistors%20for%20reconfigurable...pdf",
+   "channel_material": "Si nanosheet on SOI (top-down), Al-Si-Al heterostructure",
+   "channel_dimension": "15.4 nm Si channel thickness, W = 430 nm, LSi = 1 um",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature (15 nm film, negligible confinement); thesis compares with Eg/2",
+   "contact_metal": "single-crystalline Al (Al-Si exchange)",
+   "device_geometry": "single Ti/Au top gate covering both Al-Si junctions, 12.5 nm thermal SiO2, covers the sheet on three sides (tri-gate-like); 100 nm BOX; forming-gas contact anneal",
+   "extraction_method": "Arrhenius ln(J/T^2) vs 1/T from temperature-dependent output characteristics (3D TE, Eq. 3.3-3.5), Ea linearly extrapolated to VDS = 0 V at each VG (Fig. 3.9); averaged over 3 devices; read at fixed on-state VG",
+   "phi_n_eV": 0.22,
+   "phi_p_eV": 0.069,
+   "VFB_n_V": 5,
+   "VFB_p_V": -5,
+   "T_range_K": "295-400",
+   "Vds_V": "Ea extrapolated to VDS = 0 V; transfer curves at VD = 1 V",
+   "subthreshold_swing": "456 mV/dec (n) and 268 mV/dec (p) at VD = 1 V, room temperature",
+   "Ea_at_current_minimum_eV": "0.605 at VG = -0.2 V ('close to half the value of the energy band gap of Si')",
+   "independent_measurement": null,
+   "where_in_paper": "Sec. 4.2, p. 82, Fig. 4.6b (Ea vs VG, 3 devices); device in Fig. 4.4",
+   "value_source": "text",
+   "confidence": "high for the numbers (the thesis text writes 'eV' where the figure axis is in meV, i.e. 220 meV, 69 meV, 605 meV); low as barrier heights (on-state values)",
+   "notes": "Quote: 'slightly higher injection barriers for electrons with Ea = 220 eV at 5 V than for the holes with Ea = 69 eV at -5 V ... The highest barrier values were extracted at VG = -0.2 V with 605 eV, close to half the value of the energy band gap of Si.' Off-point check: 0.605 vs Eg/2 = 0.56. Elsewhere in the thesis (Fig. 4.27d) Ti/Au- vs Ti/Al-gated Al-Si SBFETs reach Ea ~ 0 for both carriers at |VG| = 3 V (75 meV residual for holes with Ti/Al). Ch. 5 (Al-Si1-xGex nanosheets) repeats the Small 2022 data (figure only)."
+  },
+  {
+   "study_id": "10.1016/j.sse.2025.109221",
+   "year": 2025,
+   "first_author": "Fuchsberger, A.",
+   "group_PI": "W. M. Weber / M. Sistani, TU Wien (with A. Pacheco-Sanchez, Univ. Granada)",
+   "title": "A Schottky barrier field-effect transistor platform with variable Ge content on SOI (Solid-State Electronics 230, 109221)",
+   "access_url": "https://repositum.tuwien.at/bitstream/20.500.12708/219677/1/Fuchsberger%20Andreas%20-%202025%20-%20A%20Schottky%20barrier%20field-effect%20transistor%20platform...pdf",
+   "channel_material": "reference SOI Si nanosheet (Al-Si junction); also Al-Si-Si1-xGex multi-heterojunction nanosheets with x = 0.33, 0.5, 0.75 (Si-capped)",
+   "channel_dimension": "SiGe device layers 8/8/5 nm, W 356-840 nm, L 1.44-1.82 um (Table 1); reference SOI thickness not stated in the text; sheets ~500 nm wide",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature, Si reference only (SiGe stacks are Si/SiGe/Si heterostructures with Si interlayer at the contact: effective gap ill-defined)",
+   "contact_metal": "Al (solid-state exchange; Si interlayer between Al and SiGe)",
+   "device_geometry": "single top gate Ti(10 nm)/Au(100 nm) atop channel and both junctions; ~5 nm SiO2 from dry oxidation of Si cap (SiGe samples); BOX; 10 devices per composition",
+   "extraction_method": "(i) Ea(VG) from 3D TE Arrhenius ln(J/T^2) vs 1/T (Fig. 4); (ii) flat-band voltage from a 2D TE model I = A A*2D T^(3/2) exp[-(eSBH - gamma (VGS - VFB))/kT] linearised in Arrhenius form, per bias (refs 18-20) (Fig. 5d)",
+   "phi_n_eV": null,
+   "phi_p_eV": null,
+   "VFB_n_V": "+0.6 (VFB,c at VDS = 2 V, Si reference; also +1.3 at 1 V, +1.6 at -1 V, +1.0 at -2 V) - figure read, values corrected by the off-state gate voltage",
+   "VFB_p_V": "-0.5 (VFB,c at VDS = 2 V, Si reference; also -1.1 at 1 V, -0.9 at -1 V, -0.5 at -2 V) - figure read, corrected by the off-state gate voltage",
+   "T_range_K": "RT-398 (25 K steps)",
+   "Vds_V": "2 (transfer curves); VFB at VDS = +-1, +-2",
+   "subthreshold_swing": null,
+   "Ea_at_current_minimum_eV": "~0.55 at VG = 0 V for the Si reference (Fig. 4 figure read; off-state point VG,off ~ -0.55 V in Fig. 5c); Ea at VG = -1 V ~ 0.47, +1 V ~ 0.50, +2 V ~ 0.41, -5 V ~ 0.06, +5 V ~ 0.20 (figure read)",
+   "independent_measurement": null,
+   "where_in_paper": "Fig. 4 (eSBH vs Ge content at VG = -5...+5 V), Fig. 5c (VG,off), Fig. 5d (VFB,c); text p. 5: 'corrected VFB,c is in the range of 0.5 V for n-type and -0.5 V for p-type operation' for +-2 V bias",
+   "value_source": "figure read (VFB and Ea); text gives only the +-0.5 V summary",
+   "confidence": "medium for VFB readings (clean plot); barrier at flat band not reported",
+   "notes": "The only group-IV source found that reports separate n- and p-type flat-band voltages for the same contact from transistor Arrhenius data (2D T^1.5 model), but it does not print the barrier height at those VFB. The corrected VFB,n - VFB,p gap for Si is ~1.1 V at VDS = 2 V and up to ~2.5 V at VDS = -1 V, so the two flat bands do not coincide. Interpolating Ea(VG) at the absolute VFBs would be a reviewer derivation, not an author value: not done here. Table 1 label 'Si75Ge33' is a typo for Si25Ge75. SiGe samples reach negative Ea (transparent contacts) at |VG| >= 2-3 V."
+  }
+ ],
+ "related_no_pair": [
+  {
+   "study_id": "10.1002/smll.202204178",
+   "year": 2022,
+   "first_author": "Wind, L.",
+   "group_PI": "W. M. Weber / M. Sistani, TU Wien",
+   "title": "Composition Dependent Electrical Transport in Si1-xGex Nanosheets with Monolithic Single-Elementary Al Contacts (Small 18, 2204178)",
+   "access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11475588/",
+   "channel_material": "Si, Si0.5Ge0.5, Si0.25Ge0.75 and Ge nanosheets on SOI/sSOI (Si-capped, Si buffer), Al-Si-SiGe junctions",
+   "channel_dimension": "SOI device layer 30 nm (Si sample); SiGe 5-6 nm layers with Si buffer/cap",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature, pure Si sample only",
+   "contact_metal": "single-crystalline Al (exchange at 774 K)",
+   "device_geometry": "omega-shaped Ti/Au top gate, ~10 nm ALD Al2O3, L = 1 um",
+   "extraction_method": "Arrhenius ln(J/T^2) vs 1000/T (3D TE), eSBH vs VTG (total current, includes tunnelling)",
+   "phi_n_eV": null,
+   "phi_p_eV": null,
+   "VFB_n_V": null,
+   "VFB_p_V": null,
+   "T_range_K": "300-400",
+   "Vds_V": "1",
+   "subthreshold_swing": "Table S2 in SI (not read)",
+   "Ea_at_current_minimum_eV": "Si: ~0.73 at VTG ~ -2.5 V (figure read, Fig. 3b); Si0.5Ge0.5 two maxima ~0.44 (-0.5 V) and ~0.35 (+1 V); Si0.25Ge0.75 ~0.64 at +2 V; Ge ~0.30 plateau for VTG >= 2 V (all figure read)",
+   "independent_measurement": null,
+   "where_in_paper": "Fig. 3b and text Sec. 2 (eSBH paragraph)",
+   "value_source": "figure read",
+   "confidence": "medium (low-resolution PMC figure)",
+   "notes": "Text: 'the pure Si sample showed two relatively symmetric eSBHs for holes and electrons' but no numbers. Si curve read: ~0.18 eV at VTG = -5 V, ~0.42 at 0 V, ~0.09 at +5 V. The maximum Ea (~0.73 eV) exceeds Eg/2 = 0.56 eV, relevant to the off-point bound. Heterostructure samples go negative (transparent) for holes; electron barrier grows with Ge content."
+  },
+  {
+   "study_id": "orbi.uliege.be/bitstream/2268/23642 (ESSDERC 2006, Lousberg et al., IMEC)",
+   "year": 2006,
+   "first_author": "Lousberg, G. P.",
+   "group_PI": "IMEC (S. Biesemans, M. Jurczak)",
+   "title": "Experimental and simulation study of the Schottky barrier lowering by substrate doping variation for PtSi Source/Drain SBFETs",
+   "access_url": "https://orbi.uliege.be/bitstream/2268/23642/1/ESSDERC.pdf",
+   "channel_material": "bulk Si (wells 1e16-2e17 cm^-3)",
+   "channel_dimension": "bulk (simulations use 10 nm SOI)",
+   "band_gap_eV": 1.12,
+   "gap_source": "bulk literature",
+   "contact_metal": "PtSi (550 C anneal, selective etch)",
+   "device_geometry": "planar bulk p-type SBFET, SiON gate dielectric EOT ~2 nm",
+   "extraction_method": "electron SBH: Norde method on forward I-V of PtSi/n-Si diodes; hole SBH: matching simulated Is-Vg to measured transistor curves (full-curve fit, not Arrhenius)",
+   "phi_n_eV": "0.810-0.863 (diodes; ~0.84 average at 8e16, 0.82 at higher doping)",
+   "phi_p_eV": "0.190 (2e17 cm^-3) and 0.240 (1e16 cm^-3) from transistor fit",
+   "VFB_n_V": null,
+   "VFB_p_V": null,
+   "T_range_K": "room temperature",
+   "Vds_V": null,
+   "subthreshold_swing": null,
+   "Ea_at_current_minimum_eV": null,
+   "independent_measurement": "the electron barrier comes from diodes, so it is independent of the transistor; no IPE/XPS",
+   "where_in_paper": "Fig. 3 caption (electron SBH 863/810 meV), Sec. III, Fig. 7 caption (hole SBH 190/240 meV)",
+   "value_source": "figure caption (read through a summarising web fetch, not raw text)",
+   "confidence": "medium",
+   "notes": "Fails the group's 'both from transistor data' rule (electrons from diodes, holes from a full-curve fit, bulk not SOI). Sum ~1.05-1.08 eV, close to Eg. Both barriers drop with doping, which the authors put down to image-force lowering. Useful as a PtSi reference pair."
+  }
+ ],
+ "searched_but_rejected": [
+  {
+   "study_id": "arXiv:1208.1465 (Mongillo et al., Nano Lett 12, 3074 (2012))",
+   "reason": "NiSi/Si NW with wrap gates: Arrhenius (T^2, 220-370 K) hole barriers only, 0.35 eV drain (VGD = 0) and 0.45 eV source (extrapolated), channel barrier 0.11 eV at VGC = 0. No electron barrier. Discusses bipolar devices with pinning 'close to the half-gap value (0.55 eV)' qualitatively."
+  },
+  {
+   "study_id": "arXiv:cond-mat/0609308 (Weber et al., pss(b) 2006)",
+   "reason": "Only literature bulk values (NiSi 0.66-0.75 / 0.39-0.48 eV etc.); no extraction."
+  },
+  {
+   "study_id": "arXiv:1110.5668 (Mongillo et al., Joule-assisted silicidation)",
+   "reason": "No barrier values."
+  },
+  {
+   "study_id": "10.1109/JEDS.2025.3547860 (Jeon et al. 2025, NiSi2/Si NW)",
+   "reason": "Ea only (electron Ea 54 meV at Vg = 5 V, negative Ea for holes at Vg < -1.5 V); barrier pair 0.66/0.46 eV quoted from literature. Already in sources.md related list."
+  },
+  {
+   "study_id": "10.1063/1.4975475 (Jeon et al. JAP 121, 064504 (2017), Si FinFET RFET, NiSi)",
+   "reason": "Hole Ea only (<0.1 eV down to ~0.02 eV at VPG = -4 V; Arrhenius at 22/57/92 C); flat-band positions -1.75 V / -3.75 V read from p-FET transfer curves; electron/hole SBH 0.66/0.46 quoted from literature. Read through a web-fetch summary of the EPFL accepted manuscript."
+  },
+  {
+   "study_id": "10.1016/j.sse.2024.109055 (Fuchsberger et al. SSE 226, 2025, Ge on SOI/sSOI RFETs)",
+   "reason": "Ea colour maps only (figure); no numeric barriers; strained Ge with Si interlayer (gap not well defined)."
+  },
+  {
+   "study_id": "10.1109/JEDS.2024.3350209 (Fuchsberger et al. 2024, Ge RFET)",
+   "reason": "Ea maps only; text: off-state areas 'in the range of 600 meV and above'; Al-Si-Ge multi-heterojunction; no pair."
+  },
+  {
+   "study_id": "10.1021/acsami.3c18674 (Behrle et al. ACS AMI 2024, Al-Si and Al-Ge NW)",
+   "reason": "Ea maps and 'intrinsic Ea' insets (3 devices) are figure only, no numbers in the text; data overlap with the Behrle 2024 thesis already in the DB."
+  },
+  {
+   "study_id": "PMC4498448 (Kral et al. Nano Lett 2015, Al/Ge NW)",
+   "reason": "One barrier only: hole SBH 361 meV from ungated two-terminal Arrhenius (I/T^2); compared with a 'theoretical' 200 meV. Context for the Al/Ge DB entry."
+  },
+  {
+   "study_id": "PMC7975277 (Wind/Sistani et al. ACS AMI 2021, Al-Ge-Al MSM)",
+   "reason": "One barrier only: Al-Ge hole SBH 200 +- 20 meV (temperature-dependent I/V, SI). A different value from Kral 2015 (361 meV) for the same Al/Ge contact type."
+  },
+  {
+   "study_id": "core.ac.uk/works/48726122 (Tang et al. ACS Nano 2012, Mn5Ge3/Ge NW)",
+   "reason": "p-type only; hole SBH 0.25 eV from abstract; no electron barrier."
+  },
+  {
+   "study_id": "Colli et al. pss(b) 244, 4161 (2007)",
+   "reason": "Room-temperature only; hole barriers cited (Ti 0.08 eV from earlier work, Ni 0.55 eV from another group); no extraction of both."
+  },
+  {
+   "study_id": "Glassner et al. Nano Lett 14, 6699 (2014), Multimode Si NW transistors (DOI not checked)",
+   "reason": "Only quotes literature NiSi2/Si SBH 0.63-0.79 eV; no extraction."
+  },
+  {
+   "study_id": "Knoch et al. APL 87, 263505 (2005) (DOI not checked)",
+   "reason": "NiSi on 25 nm SOI: the 0.64 eV (e) / 0.46 eV (h) values are 'expected' literature values (Maex & van Rossum), only checked for consistency with the subthreshold slope; not extracted."
+  },
+  {
+   "study_id": "10.3390/micro1020017 (Richstein, Hellmich, Knoch 2021)",
+   "reason": "Al/SiN/Si: barriers from diodes (Cheung method), hole barriers for some contacts and electron barriers for others, never both on one contact; no transistor Arrhenius."
+  },
+  {
+   "study_id": "PMC5271151 (Hallym Univ. review, ErSi SB-MOSFETs)",
+   "reason": "ErSi1.7/p-Si diode: hole SBH 0.69 (I-V), 0.83 (C-V), 0.76 eV after trap correction; electron 0.36 eV is inferred as Eg - phi_p. Diode, not transistor."
+  },
+  {
+   "study_id": "dr.ntu.edu.sg (Lu Weijie PhD thesis 2017, vertical GAA Si NW SB-MOSFETs)",
+   "reason": "Transistor SBH for electrons only (NMOS, vs VGS); both carriers only for diodes. Read through a web-fetch summary."
+  },
+  {
+   "study_id": "Zaremba-Tymieniecki & Durrani APL 98, 102113 (2011)",
+   "reason": "p-channel Si NW, hole barrier lowering model only; full text not accessible."
+  },
+  {
+   "study_id": "hdl:20.500.12708/187037 (Kuehberger 2023 MSc thesis, Ge on SOI RFET)",
+   "reason": "eSBH vs VTG and Ea maps figure only; Ge on Si with Si interlayers (gap ill-defined); the author calls one sample's eSBH curve inconsistent."
+  },
+  {
+   "study_id": "hdl:20.500.12708/228277 (Stipkovich 2026 diploma thesis)",
+   "reason": "No barrier values."
+  },
+  {
+   "study_id": "arXiv:2103.00096 (Sun ... Knoch, dual-gate RFET)",
+   "reason": "No barrier or Ea values."
+  },
+  {
+   "study_id": "arXiv:1407.5413 (Mongillo et al., PtSi clustering)",
+   "reason": "Low-temperature resonant tunnelling; no barrier pair (abstract checked only)."
+  },
+  {
+   "study_id": "Beister et al. pss(c) 2014 'Temperature dependent switching behaviour of nickel silicided undoped silicon nanowire devices'",
+   "reason": "Likely relevant (NiSi2/Si NW, temperature-dependent), but not accessible: TU Dresden FIS blocked by bot protection, no open copy found."
+  },
+  {
+   "study_id": "Dubois & Larrieu JAP 96, 729 (2004); Larrieu PhD thesis Lille 2004",
+   "reason": "Likely relevant (Arrhenius barrier extraction in PtSi/ErSi SB-MOSFETs), but the open thesis host (pepite-depot.univ-lille.fr) was blocked by the proxy; not verified."
+  },
+  {
+   "study_id": "Pregl PhD thesis TU Dresden 2015 (qucosa-171112)",
+   "reason": "NiSi2/Si NW array SBFETs; qucosa host blocked by the proxy; abstract mentions no barrier extraction."
+  },
+  {
+   "study_id": "Fuchsberger et al. Adv. Electron. Mater. 2023, SiGe RFET with crystalline Al contacts (DOAJ fab59ec6009b437d8bb1cb383c08d31f; DOI not checked)",
+   "reason": "No PDF bitstream in repositum; only the abstract was seen (no barrier values in it)."
+  }
+ ]
+}
