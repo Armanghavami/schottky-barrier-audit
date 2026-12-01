@@ -1,6 +1,6 @@
 # Forward test from device geometry
 
-Short paper Section 5 and Table 2; companion Appendix I.
+Full paper Appendix I; short version Section 5 and Table 2.
 
 - `forward_wires.py`, `forward_2d.py`: predicted kink readings and shortfalls for the failing devices with published gate stacks.
 - `niu_sens.py`: sensitivity of the 2D Te prediction to mass, permittivity, thickness and oxide.

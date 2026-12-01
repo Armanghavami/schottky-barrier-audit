@@ -25,4 +25,4 @@ sbdiag-profile-nw --d 35 --tox 13.5 --eps_s 16 --eps_ox 9 --charge > profile.jso
 Input: one JSON file per device (see `examples/`). Energies in eV, voltages in V, lengths in nm.
 
 ## Status
-Version 0.1.0, released with the paper. MIT licence (see `LICENSE` at the repository root). Eq. (12) in the code and in the companion paper is Eq. (3) of the short paper.
+Version 0.1.0, released with the paper. MIT licence (see `LICENSE` at the repository root). Eq. (12) in the code and in the full paper is Eq. (3) of the short version.

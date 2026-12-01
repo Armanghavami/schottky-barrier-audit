@@ -19,4 +19,4 @@ The flat-band step reports where the larger reading was taken, not whether its v
 
 Limits: exponential spike (Theta^2/D > 0.03 makes the result shape-dependent; use the general WKB form then),
 WKB (exact quantum differs by up to ~0.03 eV, validation/sweep.py), no leakage, no barrier inhomogeneity.
-MIT licence (see `LICENSE` at the repository root). Eq. (12) here is Eq. (3) of the short paper.
+MIT licence (see `LICENSE` at the repository root). Eq. (12) here is Eq. (3) of the short version.

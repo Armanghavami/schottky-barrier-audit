@@ -11,5 +11,5 @@ Attribution: cite the paper as given in `CITATION.cff`.
 
 Third-party values. The barrier readings, band gaps and digitised curves are values reported in, or read from,
 published work. Cite the original studies (listed in each database record under `source`, and in the papers) when
-you use them. The digitised curves of device A come from a CC BY 3.0 article (ref. [17] of the short paper);
+you use them. The digitised curves of device A come from a CC BY 3.0 article (ref. [17] of the short version);
 those of device B come from an IEEE paper (ref. [18]), of which only digitised values, and no figure, are given here.

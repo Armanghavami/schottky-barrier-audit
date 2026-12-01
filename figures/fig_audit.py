@@ -1,4 +1,4 @@
-"""Figure 1 of the short paper: barrier sum against band gap for every tested pair of the audit (audit_db_v3.json)."""
+"""Figure 1 of the short version of the paper: barrier sum against band gap for every tested pair of the audit (audit_db_v3.json)."""
 import json, sys, os
 import matplotlib
 matplotlib.use("Agg")

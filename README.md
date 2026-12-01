@@ -12,8 +12,8 @@ we could find, the papers that report it, and everything needed to rerun each nu
 
 | | |
 | --- | --- |
-| **[Read the paper (8 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier.pdf)** | The finding, the rule, the audit and the measurements that would settle the open case. Start with this one. |
-| [Companion paper (40 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier_companion.pdf) | Full derivations, every audited pair, the validation against exact quantum transport and the complete Al/Ge analysis. |
+| **[Short version (8 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier_short.pdf)** | For reading quickly: the finding, the rule, the audit and the measurements that would settle the open case. Start here. |
+| **[Full paper (40 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier.pdf)** | The complete paper: all derivations, every audited pair, the validation against exact quantum transport and the full Al/Ge analysis. |
 | [Pair calculator](web/barrier-pair-check.html) | A one-page calculator for the barrier sum. Download the file and open it in a browser. |
 
 ## Main results
@@ -26,7 +26,7 @@ we could find, the papers that report it, and everything needed to rerun each nu
 - **The extraction is repeatable.** A second, blind extraction from the papers alone agrees within 0.02 eV on all 43
   shared records, and 40 of 43 verdicts agree.
 - **A closed-form rule says when a reading stops being the barrier.** The larger barrier of an ambipolar pair is read
-  past the crossover of the two carriers. Eq. (3) of the paper gives the shortfall and agrees with exact Schrödinger
+  past the crossover of the two carriers. Eq. (12) of the full paper (Eq. (3) of the short version) gives the shortfall and agrees with exact Schrödinger
   transport within 15 meV in 90 % of 1,280 cases.
 - **Gate-thinned tunnelling explains only part of it.** Run forward from each published geometry with nothing
   fitted, the rule explains the whole shortfall only behind a sub-nanometre equivalent oxide, 19–69 % of it in
@@ -38,15 +38,15 @@ Our recommendation: report such values as effective activation energies unless t
 
 | Folder | Contents |
 | --- | --- |
-| [`paper/`](paper/) | The paper and the companion paper (PDF) |
-| [`database/`](database/) | The audit database. `audit_db_v3.json` is the final version used in both papers; see its README |
+| [`paper/`](paper/) | The full paper and its short version (PDF) |
+| [`database/`](database/) | The audit database. `audit_db_v3.json` is the final version used in both versions of the paper; see its README |
 | [`database/blind/`](database/blind/) | The extraction protocol (fixed before the second extraction), the blind extraction, the comparison and the search log |
 | [`data/`](data/) | Activation energies and transfer curves of the Al/Ge devices, digitised from the published figures |
 | [`sbdiag/`](sbdiag/) | Python package that runs the checks on any reported pair, with tests |
-| [`tool/`](tool/) | Single-file version of the same checks (companion, Appendix G) |
+| [`tool/`](tool/) | Single-file version of the same checks (full paper, Appendix G) |
 | [`validation/`](validation/) | Exact quantum transport, the 1,280-case sweep, model kink readings, 2D electrostatics and the positive control |
-| [`forward/`](forward/) | The forward test from device geometry (paper Section 5, companion Appendix I) |
-| [`figures/`](figures/) | The audit figure (paper Fig. 1) and the regime map (companion Fig. 2), with their scripts |
+| [`forward/`](forward/) | The forward test from device geometry (full paper Appendix I, short version Section 5) |
+| [`figures/`](figures/) | The audit figure (short version Fig. 1) and the regime map (full paper Fig. 2), with their scripts |
 | [`web/`](web/) | The one-page pair calculator |
 
 ## Check a pair yourself
@@ -67,13 +67,13 @@ Python 3.9 or later with `numpy` and `scipy`, plus `matplotlib` for the figures 
 ```
 pip install numpy scipy matplotlib pytest
 
-# audit counts (paper Section 4, companion Section 3)
+# audit counts (full paper Section 3, short version Section 4)
 cd database && python3 merge_audit.py && python3 merge_blind.py && python3 merge_expansion.py && cd ..
 cat database/audit_stats_v3.txt          # 57 tested, 25 Arrhenius (24 fail short), 32 fitted
 
 # figures
-python3 figures/fig_audit.py             # paper, Fig. 1
-python3 figures/fig_regime.py            # companion, Fig. 2
+python3 figures/fig_audit.py             # short version, Fig. 1
+python3 figures/fig_regime.py            # full paper, Fig. 2
 
 # tests of the diagnostic package
 cd sbdiag && python3 -m pytest -q && cd ..
@@ -106,7 +106,7 @@ where it appears in your paper. Corrections will be credited and the counts upda
   title        = {When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs},
   year         = {2026},
   howpublished = {\url{https://github.com/Armanghavami/schottky-barrier-audit}},
-  note         = {Preprint, with a companion paper}
+  note         = {Preprint, with a short version}
 }
 ```
 
