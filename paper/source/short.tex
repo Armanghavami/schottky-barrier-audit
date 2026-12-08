@@ -1,0 +1,271 @@
+\documentclass[journal]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{cite}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Ea}{E_{\mathrm a}}
+\newcommand{\Eg}{E_{\mathrm g}}
+\newcommand{\pn}{\phi_{\mathrm n}}
+\newcommand{\pp}{\phi_{\mathrm p}}
+
+\begin{document}
+
+\title{When Is an Activation Energy a Schottky Barrier? A Band-Gap Test for Published Barrier Pairs}
+
+\author{Arman~Ghavami%
+\thanks{This work received no external funding.}%
+\thanks{A. Ghavami is an independent researcher in Vienna, Austria.}}
+
+\markboth{Preprint, 8 December 2026}{Ghavami: When Is an Activation Energy a Schottky Barrier?}
+
+\maketitle
+
+\begin{abstract}
+Schottky barriers of gated nanowire and two-dimensional transistors are routinely read by Arrhenius extraction at the gate voltage taken as flat band. At one contact the electron and hole barriers must add up to the band gap. Among 57 published electron--hole pairs from 16 studies, extracted twice, the second time blind, 24 of the 25 pairs read from activation energies fall 0.3--1.0~eV short of the gap, in ten of eleven studies from eight groups and in devices published from 2015 to 2025 alike, while 23 of 32 pairs from fits that include tunneling pass. As a positive control, 11 pairs from classic Schottky diodes with thick depletion walls pass the same test (10 pass, one borderline, none short), while two contacts whose wall is thinned by heavy doping fall 0.19 and about 0.5~eV short. We give a closed-form rule for when an activation energy stops being the barrier: the larger barrier of an ambipolar pair is read past the crossover of the two carriers and reads low by an amount set by the band bending and a thermal tunneling length. It agrees with exact Schr\"odinger transport within 15~meV in 90\% of 1280 cases. Run forward from each device's geometry, it explains the whole shortfall only behind a subnanometer equivalent oxide, 19\%--69\% of it in nanowires, and under 15\% on flakes behind thick SiO$_2$. We propose that such values be reported as effective activation energies unless the pair passes the sum.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Activation energy, nanowire transistors, Schottky barriers, two-dimensional (2-D) materials.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{T}{he} Schottky barrier at a metal contact sets how much current a nanowire or two-dimensional (2-D) transistor can carry, and most reported values come from one procedure. The current is measured at several temperatures, $\ln(I/T^{\gamma})$ is plotted against $1/kT$ at each gate voltage, and the slope gives an activation energy $\Ea(V_{\mathrm G})$. As the gate moves the band, $\Ea$ falls until the band at the contact is flat; the value at that kink is reported as the barrier. In an ambipolar device the procedure is run on both branches and gives an electron and a hole barrier for the same contact.
+
+Arrhenius extraction is known to read low when carriers tunnel below the barrier top, when the barrier is laterally uneven, or when a parallel path carries part of the current \cite{padovani1966,crowell1969,werner1991,tung2014}. In reconfigurable nanowire transistors the extracted activation energy has been shown to fall with gate voltage through tunneling, to be limited by the channel, and even to turn negative \cite{jeon2025}. In 2-D contacts the knee of $\Ea(V_{\mathrm G})$ need not mark flat band \cite{murali2021}, and interface traps can halve the extracted barrier \cite{jawa2025}. What has not been asked is whether published electron--hole pairs are consistent with one band diagram at all, and when a kink reading can be trusted.
+
+Two identities answer the first question without a device model. The barrier sum is stated in a review of reconfigurable transistors \cite{mikolajick2022} and has been used in reverse to estimate band gaps \cite{das2014,park2020,yan2017}, but not as a test of published pairs on channels of known gap. By Tolman's interpretation \cite{tolman1920,truhlar1978}, an Arrhenius slope is the current-weighted mean energy at which carriers cross. That answers the second question: a reading falls below the barrier exactly when carriers cross below its top, and Section~III says when that happens. Derivations, the complete audit table, and the full validation are given in an extended version of this work \cite{full}.
+
+\section{Two Checks That Need No Device Model}
+\emph{Barrier sum:} At one metal the Fermi level is common to both carriers, so the electron and hole barriers span the gap at the interface
+\begin{equation}
+\pn + \pp = \Eg + \Delta E_{\mathrm{conf}}
+\label{eq:sum}
+\end{equation}
+where $\Delta E_{\mathrm{conf}}$ is any confinement shift of a thin wire or flake. A pair fails when the shortfall exceeds the combined uncertainty of the gap and both readings plus $2kT$. Passing does not prove two interface barriers; failing shows that at least one value is not one, or that the gap at the interface differs from the channel gap. For the failing pairs below, passing would need an interface gap a third to seven tenths smaller than the channel gap. Two common complications cannot rescue a short sum. A laterally uneven barrier lowers both readings, because each carrier crosses where its own barrier is lowest, so the sum falls further. Two contacts that differ cannot either: published readings are extrapolated to zero drain bias, where every carrier crosses both contacts and each reading is set by the higher of the two barriers, which can only raise the sum.
+
+\emph{Off-point bound:} At the current minimum each carrier crosses at most its own barrier, or the channel band where that lies higher, and near the minimum the channel sits close to midgap, so the activation energy there cannot exceed $\max(\pn,\pp,\Eg/2)+2kT$. An off point above this bound means that the pair cannot carry the off current alone.
+
+A common flat band, the requirement that both kinks fall at the same gate voltage, is a weaker test than it looks. On model devices with known barriers the sum passes the pairs whose readings are right (four pass, two borderline) and fails all eight that are wrong, while a common flat band fails all fourteen, right ones included. The larger barrier of an ambipolar pair is never read at flat band (Section~III), so the flat band says where a reading was taken, and the sum says whether its value can be right.
+
+\section{When a Reading Stops Being the Barrier}
+In an ambipolar device the carrier with the smaller barrier dominates near flat band of the other, so the larger barrier can only be read past the point where its carriers overtake the others. There the gate has already bent the band at the contact by $\Delta\psi$ and made the spike thinner, and carriers tunnel below its top. For an exponential spike of decay length $\lambda$, an exact WKB treatment with Boltzmann carriers gives
+\begin{equation}
+\ell = \frac{\hbar}{\sqrt{8m^{*}kT}},\quad \Theta = \frac{\ell\,\Delta\psi}{kT\,\lambda},\quad D = \frac{\Delta\psi}{kT}
+\label{eq:defs}
+\end{equation}
+\begin{equation}
+\Ea = \phi - kT\,g(\Theta,D),\quad g = 1 + \frac{\int_{-\infty}^{D} u\,W(u)\,du}{\int_{-\infty}^{D} W(u)\,du}
+\label{eq:rule}
+\end{equation}
+with $W(u)=e^{u}$ for $u<0$ and
+\begin{equation}
+W(u) = \exp\!\left[u - \frac{2D^{3/2}}{\Theta}\,h\!\left(\frac{u}{D}\right)\right],\quad 0\le u\le D
+\label{eq:W}
+\end{equation}
+where $h(t)=\sqrt{t}-\sqrt{1-t}\,\arcsin\sqrt{t}$. Here $\ell$ is a thermal tunneling length (1.6~nm for electrons in Ge at 345~K), and $\Theta$ is the gated counterpart of the ratio $E_{00}/kT$ that separates thermionic from thermionic-field emission \cite{padovani1966,crowell1969}. Behind a thick spike $g\to\Theta^2+3/2$, so the reading lies within about $kT$ of the barrier for $\Theta$ up to 0.5 and within $2kT$ for $\Theta$ up to 1. Behind a thin spike $g\to D$ and the reading follows the band in the channel instead of the barrier. A single carrier, read at its own flat band, has $\Delta\psi\approx 0$ and is read correctly.
+
+The rule was checked against exact Schr\"odinger transport: it agrees within 15~meV in 90\% of 1280 cases, reproduces model kink readings within 24~meV, and in a general-profile form agrees within 0.02~eV on self-consistent 2-D profiles of a gated nanowire junction \cite{full}. For wires, $\lambda$ follows from the surrounding-gate natural length \cite{auth1997}; for flakes with a top contact and a back gate, a self-consistent model shows that the planar length $(\varepsilon_x t_{\mathrm b} t_{\mathrm{ox}}/\varepsilon_{\mathrm{ox}})^{1/2}$ reproduces the readings within 0.1~eV. Behind 90--300~nm of SiO$_2$ both readings come out within 0.03~eV of the true barriers; with 3--10~nm of HfO$_2$ the sum falls 0.16--0.38~eV short.
+
+Three signs in a paper's own data flag a reading taken in this regime or through a parallel path: $\Ea$ falling faster than the gate can move the band, a reading taken within ten times the current minimum, and a curved Arrhenius plot.
+
+\section{Audit of Published Pairs}
+We collected every published pair we could find in which one study reports both an electron and a hole barrier for the same contact on the same channel, from temperature-dependent transport or from a model fit of transfer curves, on a channel whose gap is known to about 0.1~eV. The protocol, including the pair definition and the verdict rule, was written down before the second round of extraction. Values read at a fixed on-state gate voltage were recorded but not tested. A pair passes if its sum lies within 0.1~eV of the gap range, is borderline up to 0.2~eV, and fails beyond that. Each verdict carries a probability from the reading uncertainty (0.02~eV for tabulated values, 0.03--0.05~eV for figure reads, device spreads added in quadrature) and the uncertainty of the gap edges.
+
+A second extraction was then made blind, from the papers alone, without access to our values or database (both extractions were AI-assisted; see the Acknowledgment). Thirteen of the sixteen studies on its list were reachable. On the 43 records both extractions hold, every value agrees within 0.02~eV, and 40 of 43 verdicts agree; the three that differ are single black-phosphorus devices on the edges between pass, borderline, and over, where our database used device ranges. No pair moved between pass and fail short. The second extraction also found eleven pairs in the same studies that the first had missed or left in its notes. A third, separate search under the same protocol read about 220 of 1340 candidate papers in full and added five pairs from two further studies \cite{ghosh2025,wang2016}, whose values we checked against the papers. All are included below. A fourth search, about 300 further records aimed at group-IV reconfigurable transistors and 2-D polarity-controlled devices, found no further gated pair in an accessible full text; the remaining candidates sit behind publisher access and are listed in the database.
+
+\begin{table}[!t]
+\caption{Barrier-Sum Verdicts for the 57 Tested Pairs, by Channel Family and by How the Pair Was Obtained}
+\label{tab:audit}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.15cm}>{\raggedright\arraybackslash}p{1.85cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{1.95cm}@{}}
+\toprule
+Family & Arrhenius pairs & Fitted pairs & Studies\\
+\midrule
+Group-IV nanowires and thin Si & 7: all fail short & 1: pass & \cite{ghosh2025,behrle2025,behrle2024,penumatcha2015,pacheco2022}\\[2pt]
+Transition-metal dichalcogenides & 14: 13 fail short, 1 pass & 16: all pass & \cite{wang2016,zhou2023,wang2019,pradhan2018,mleczko2019,jang2022,tunga2023}\\[2pt]
+2-D tellurium & 1: fail short & -- & \cite{niu2025}\\[2pt]
+Carbon nanotubes & 3: all fail short & -- & \cite{pacheco2022,gangavarapu2017}\\[2pt]
+Black phosphorus & -- & 15: 6 pass, 4 borderline, 5 over & \cite{yan2017,penumatcha2015,wang2018}\\
+\midrule
+All & 25: 24 fail short, 1 pass & 32: 23 pass, 4 borderline, 5 over & 16 studies, 13 groups\\
+\bottomrule
+\end{tabular}
+\\[3pt]
+\parbox{\columnwidth}{\footnotesize Arrhenius pairs: activation energies read at the flat-band kink. Fitted pairs: model fits that include tunneling.}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.92\columnwidth]{fig1_audit.pdf}
+\caption{Reported barrier sum against the band gap for the 57 tested gated pairs and the 13 ungated control pairs. Filled circles: gated pairs read from activation energies at the flat-band kink. Open squares: gated pairs from model fits that include tunneling. Triangles: classic Schottky diodes with thick depletion walls. Diamonds: ungated contacts whose wall is thinned by heavy doping. Bars show the ranges of the readings and of the gap. Shaded bands mark the pass (0.1~eV) and borderline (0.2~eV) zones; the dashed line is sum $=\Eg/2$. Twenty-four of the twenty-five activation-energy pairs lie below the borderline zone; every diode pair lies within it.}
+\label{fig:audit}
+\end{figure}
+
+The split follows the method and the wall, not the material (Table~\ref{tab:audit}, Fig.~\ref{fig:audit}). Twenty-four of twenty-five Arrhenius pairs fall short of the gap, by 0.29 to 0.98~eV. They come from ten of the eleven studies that report Arrhenius pairs, from eight independent groups, and from every family in which such pairs exist. In all twenty-four the larger of the two readings lies below $\Eg/2$, which two barriers at one junction cannot do. Twenty-three of the twenty-four verdicts hold with a probability of at least 97\%; the exception is Al/Ge, at 91\%. For Al/Ge the authors also give one-dimensional Landauer means, 0.29 and 0.16~eV, whose sum of 0.45~eV against 0.62--0.66~eV is only borderline. That hole mean includes one device whose one-dimensional hole value, 0.29~eV, is about three times the 0.095~eV of the other devices and more than five times the three-dimensional value of the same device; without it the one-dimensional sum is 0.39~eV and fails. The one passing Arrhenius pair uses a doped van der Waals contact on MoS$_2$ \cite{jang2022}. The two Si nanowire arrays are earlier devices \cite{jeon2015,jeon2017} reanalyzed in \cite{pacheco2022}.
+
+\emph{Positive control:} If the sum test is sound, it must pass contacts whose barriers are known to be read correctly. Classic Schottky diodes on n- and p-type wafers with the same metal or silicide are such a case: the depletion wall is tens to hundreds of nanometers thick, so carriers cannot tunnel through it, and no gate bends the band. We collected every such pair we could reach in which one study reports both barriers (Table~\ref{tab:control}). All eleven pairs, from ten studies between 1981 and 2026, from I--V, C--V, internal photoemission and ballistic-carrier microscopy, pass or sit at the edge: ten pass and one overshoots to borderline; none falls short (Fig.~\ref{fig:classes}a). Two of these studies state the sum check themselves \cite{durcan2014,maeda2026}. Two further contacts are ungated but have their wall thinned by heavy doping, and their barriers were read with a thermionic model although the authors attribute the current to tunneling \cite{hutin2008,jun2011}. Both fall short, by 0.19 and about 0.5~eV. The same test therefore passes thick walls, passes tunneling-aware fits, and fails thermionic readings taken through thin walls, whether the wall is thinned by a gate or by doping.
+
+\begin{table}[!t]
+\caption{Positive Control: Electron--Hole Pairs From Ungated Schottky Diodes, and Two Contacts Thinned by Doping}
+\label{tab:control}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{1.6cm}ccc@{}}
+\toprule
+Contact / semiconductor & Method & $\pn$, $\pp$ (eV) & $\Eg$ (eV) & Sum$-\Eg$\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Thick depletion wall (diodes)}}\\
+RE silicides / Si \cite{tu1981} & I--V & 0.40, 0.70 & 1.12 & $-0.01$\\
+ErSi$_{1.7}$ / Si \cite{duboz1989} & I--V, C--V, IPE & 0.28, 0.74 & 1.12--1.17 & $-0.10$\\
+PtSi / Si, 77~K \cite{tsaur1990} & I--V & 0.914, 0.197 & 1.16 & $-0.05$\\
+PtSi / Si, H$_2$ \cite{tsaur1990} & I--V & 0.927, 0.184 & 1.16 & $-0.05$\\
+FeSi / Si, 0~K \cite{erlesand1994} & I--V--T, C--V & 0.68, 0.40 & 1.17 & $-0.08$\\
+NiSi / Si \cite{jun2011} & I--V--T & 0.68, 0.43 & 1.12 & 0.00\\
+TiN / Ge \cite{iyota2011} & I--V & 0.18, 0.50 & 0.66 & $+0.01$\\
+C / Si \cite{graham2012} & I--V & 0.46, 0.66 & 1.12 & 0.00\\
+Graphene / Si \cite{mohammed2012} & J--V fit & 0.60, 0.67 & 1.12 & $+0.15$\\
+W / Si, 80~K \cite{durcan2014} & BEEM, BHEM & 0.71, 0.47 & 1.17 & $+0.01$\\
+ICO:H / Ge, 80~K \cite{maeda2026} & C--V & 0.263, 0.471 & 0.73 & 0.00\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Wall thinned by heavy doping}}\\
+Ti / n$^+$, p$^+$ GeOI \cite{hutin2008} & $R_{\mathrm{c}}$ (tunneling) & 0.32, 0.15 & 0.66 & $-0.19$\\
+NiSi + Sb / Si \cite{jun2011} & I--V--T & $<$0.1, 0.53 & 1.12 & $\approx-0.5$\\
+\bottomrule
+\end{tabular}
+\\[3pt]
+\parbox{\columnwidth}{\footnotesize Sum$-\Eg$ is measured to the nearest edge of the gap range; IPE: internal photoemission; BEEM/BHEM: ballistic electron/hole emission microscopy. Graphene/Si values are midpoints of device ranges. Ten of eleven diode pairs pass; the graphene pair overshoots to borderline.}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig2_classes.pdf}
+\caption{(a) Shortfall of the barrier sum for every tested pair, grouped by how thick the wall in front of the carriers is and how the barrier was read; vertical bars mark the medians. Thermionic readings fail only where the wall is thin. (b) Shortfall of the gated pairs against the year the device was published: activation-energy pairs fail short in every year from 2015 to 2025, and fitted pairs pass or overshoot.}
+\label{fig:classes}
+\end{figure*}
+
+Nor is the failure tied to a generation of devices. The failing activation-energy pairs come from devices published in every year from 2015 to 2025 (Fig.~\ref{fig:classes}b): the four pairs up to 2017, twelve of thirteen from 2018--2022, and all eight from 2023--2025 fall short, with median shortfalls of 0.49, 0.78 and 0.56~eV. No study reports the decay length of the spike at its contact, so the shortfall cannot be plotted against it directly; Section~V estimates it from the geometry instead.
+
+Fitted pairs behave differently. Twenty-three of thirty-two pass, including all sixteen on MoTe$_2$, the same material whose Arrhenius pairs fail by 0.42 to 0.96~eV \cite{wang2016,wang2019}. The five that overshoot are thin black-phosphorus flakes, whose gap changes fast with thickness and is itself taken from a formula. This is a consistency audit of what has been published, not an estimate of how often readings fail across the field: the studies were found by search, and a failing pair shows that one reading is not an interface barrier without saying which.
+
+\section{Forward Test From Geometry}
+Can gate-thinned tunneling alone explain the shortfalls? For each failing device with a published gate stack we took the smaller reading as right, set the larger barrier to the gap minus it, computed $\lambda$ from the geometry (the surrounding-gate length \cite{auth1997} for wires, the planar length for flakes), and predicted both kink readings with (\ref{eq:rule}); Table~\ref{tab:forward} gives the results. This is generous to tunneling: it gives the larger barrier the most room the gap allows.
+
+\begin{table*}[!t]
+\caption{Forward Test: Shortfall of the Barrier Sum Predicted by (\ref{eq:rule}) From the Gate Geometry Alone, With Nothing Fitted, Against the Published Shortfall}
+\label{tab:forward}
+\centering
+\footnotesize
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Device & Gate & $\lambda$ (nm) & Published shortfall (eV) & Predicted shortfall (eV) & Share explained\\
+\midrule
+2-D Te $\sim$6~nm, NiTe$_x$ \cite{niu2025} & TiO$_x$, EOT 0.88~nm & 5.6 (3.7--8.4) & 0.29 & 0.29 (0.27--0.32) & about 100\%\\
+Al/Ge wire 35~nm \cite{behrle2025} & 13.5~nm Al$_2$O$_3$ & 15.2 & 0.32 & 0.22 & 69\%\\
+Al/Ge wire 20~nm \cite{behrle2021}$^{*}$ & 22~nm Al$_2$O$_3$ & 11.3 & 0.58 & 0.28 & 48\%\\
+Al/SiGe wire 50~nm \cite{behrle2024} & 10.5~nm Al$_2$O$_3$ & 18.1 & 0.65 & 0.16 & 25\%\\
+Al/Si wire 70~nm \cite{behrle2024} & 9~nm SiO$_2$ & 27.0 & 0.58 & 0.11 & 19\%\\
+MoTe$_2$ monolayer, Pd/Au \cite{wang2019} & 300~nm SiO$_2$ & 26.5 & 0.82 & 0.10 & 13\%\\
+MoTe$_2$ few-layer, Cr/Au \cite{wang2019} & 300~nm SiO$_2$ & 70.7 & 0.67 & 0.05 & 7\%\\
+ReSe$_2$ 6.7~nm, Cr/Au \cite{pradhan2018} & 285~nm SiO$_2$ & 79.8 & 0.97 & about 0.04 & about 4\%\\
+\bottomrule
+\end{tabular}
+\\[3pt]
+\parbox{\textwidth}{\footnotesize $\lambda$ is the decay length of the spike set by the geometry. $^{*}$Not in the audit: a single device from a thesis. The range for Te covers effective mass, permittivity, flake thickness, and oxide; for the 35-nm Al/Ge wire, the 53-nm diameter given in \cite{behrle2024} lowers the share to 52\%.}
+\end{table*}
+
+Geometry explains the 2-D Te shortfall in full: behind a 0.88-nm equivalent oxide the spike is only a few nanometers thick, and an electron barrier near 0.3~eV would read about 0.04--0.10~eV, consistent with the low contact resistance the authors report. (The two readings there come from different devices.) In nanowires it explains a fifth to two thirds, and on flakes behind 285--300~nm of SiO$_2$, where a self-consistent top-contact model reads both barriers within 0.03~eV, almost none. Most failing readings therefore carry something other than tunneling through a gate-set spike, and only the sum detects it.
+
+\section{The Al/Ge Case and the Measurements That Would Settle It}
+The Al--Ge--Al nanowire is the best documented failing pair \cite{behrle2025,behrle2024,behrle2021}. Three statements need no transport model beyond (\ref{eq:rule}). The pair fails the sum by at least 0.24~eV, ten times what confinement can supply. The electron value of 0.27--0.32~eV was read 0.43--0.46~eV of band bending past the hole flat band, within a factor of about three of the current minimum, where the Arrhenius plots curve, so it is an activation energy and not a flat-band reading. The activation energy at the current minimum lies 0.2~eV above the off-point bound for the published pair, so a channel of higher energy carries the off current.
+
+What is not established is the electron barrier itself. With the hole value, the sum gives 0.56--0.61~eV. Equation (\ref{eq:rule}) gives 0.52--0.70~eV for the 2--4-nm spike that fits of the transfer curves prefer, but only 0.37--0.43~eV for the 12--15~nm that the electrostatics give. Every estimate lies above the published reading. For tunneling alone to produce the reading, the spike would have to decay over about 3.4~nm; in a depletion picture that needs about $7\times10^{18}$~cm$^{-3}$ of positive charge in the Ge next to the contact ($7.5\times10^{12}$~cm$^{-2}$ as a sheet). Neither charge usually discussed for this junction is positive: Al dopes Ge p-type, and atomic-layer-deposited Al$_2$O$_3$ is best known for negative fixed charge. Such a layer is not ruled out, but no measurement has shown it, so a parallel path at the kink is the simpler reading.
+
+Three measurements on devices of one process would separate the explanations (Table~\ref{tab:rivals}). Internal photoemission \cite{afanasev2014} is decisive because it measures the barrier as an energy threshold, independent of tunneling, leakage, and temperature. At 77~K the indirect gap of Ge (about 0.73~eV) lies above the whole 0.2--0.72-eV range, so thresholds near 0.27 and near 0.6~eV would both appear without band-to-band absorption. The yield must be taken per absorbed photon, read from a Fowler plot at the hole flat band, and checked against intensity, drain bias, and a device without the junction. The earlier hot-electron cutoff on these junctions \cite{sistani2020} shows that a photocurrent is measurable, but at room temperature its 0.67--0.83-eV cutoff sits too close to the gap to separate emission from absorption.
+
+\begin{table*}[!t]
+\caption{What Each Explanation of the Low Al/Ge Electron Reading Predicts for Three Measurements on Devices of One Process}
+\label{tab:rivals}
+\centering
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.1cm}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule
+Explanation & Photoemission threshold at 77~K & Kink reading, oxides of 5/13.5/20~nm & Kink current vs.\ Ge segment length\\
+\midrule
+A. Interface barrier of 0.27--0.32~eV & 0.27--0.32~eV & about 0.25--0.27~eV for all three & independent\\
+B. Barrier 0.55--0.60~eV, spike set by the gate & 0.55--0.60~eV & rises: about 0.37, 0.43--0.45, 0.45--0.48~eV & independent\\
+C. Barrier 0.55--0.60~eV, spike thinned to 2--4~nm by interface charge & 0.55--0.60~eV & about 0.25--0.33~eV for all three & independent\\
+D. Barrier 0.55--0.60~eV, parallel path carries the kink current & 0.55--0.60~eV & near the 0.31--0.34~eV of the off-state floor & scales with length and surface\\
+E. Low-barrier patches in a higher barrier & weak onset near 0.3~eV below a main threshold near 0.55--0.60~eV & little change; plots stay curved & independent; scales with contact area\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Conclusion}
+An activation energy read at a kink is a Schottky barrier only when the reading carrier dominates at its own flat band and the spike in front of it is thick on the scale of the thermal tunneling length. The larger barrier of an ambipolar pair fails the first condition by construction, and (\ref{eq:rule}) gives the error. Two checks need no device model: the barrier sum and the off-point bound. Applied to 57 published pairs from 16 studies, checked by a second, blind extraction, the sum fails 24 of 25 Arrhenius pairs, by 0.29--0.98~eV, while 23 of 32 pairs fitted with tunneling models pass, and eleven pairs from thick-wall diodes pass as a positive control. The failures span every year from 2015 to 2025; what they share is a thermionic reading taken through a thin wall. Run forward from the published geometry, gate-thinned tunneling explains the whole shortfall only behind a subnanometer equivalent oxide, a fifth to two thirds of it in nanowires, and almost none on flakes behind thick SiO$_2$. Most failing readings therefore carry something other than tunneling through the gate-set spike, and only the sum detects it.
+
+We suggest that every reported pair state both readings, the gate voltages at which they were read, the gap used, and their sum, and that an activation energy that fails the sum be reported as an effective activation energy rather than a barrier. For the Al/Ge junction, internal photoemission at 77~K, a gate-oxide series, and a segment-length series on one process would fix the barrier and the mechanism of the low reading.
+
+\section*{Data Availability}
+All data analyzed here are published. The audit database (version 4, with the control pairs; every pair screened, with its values, source, gap range, verdict, and verdict probability), the extraction protocol and both extractions, the digitized transfer curves, the diagnostic tool, and the scripts behind every number and figure are openly available at \url{https://github.com/Armanghavami/schottky-barrier-audit} (code under the MIT license, data and text under CC BY 4.0).
+
+\section*{Acknowledgment}
+The author used AI tools for literature search, data extraction and help with code. The author develops device-characterization software; it was not used in this work.
+
+\begin{thebibliography}{99}
+\bibitem{padovani1966} F. A. Padovani and R. Stratton, ``Field and thermionic-field emission in Schottky barriers,'' \emph{Solid-State Electron.}, vol.~9, pp.~695--707, 1966.
+\bibitem{crowell1969} C. R. Crowell and V. L. Rideout, ``Normalized thermionic-field (T-F) emission in metal-semiconductor (Schottky) barriers,'' \emph{Solid-State Electron.}, vol.~12, pp.~89--105, 1969.
+\bibitem{werner1991} J. H. Werner and H. H. G\"uttler, ``Barrier inhomogeneities at Schottky contacts,'' \emph{J. Appl. Phys.}, vol.~69, pp.~1522--1533, 1991.
+\bibitem{tung2014} R. T. Tung, ``The physics and chemistry of the Schottky barrier height,'' \emph{Appl. Phys. Rev.}, vol.~1, 2014, Art. no.~011304.
+\bibitem{jeon2025} D.-Y. Jeon \emph{et al.}, ``Channel length dependence of effective barrier height experienced by charge carriers in Schottky-barrier transistors based on Si-nanowire arrays,'' \emph{IEEE J. Electron Devices Soc.}, vol.~13, pp.~168--172, 2025, doi: 10.1109/JEDS.2025.3547860.
+\bibitem{murali2021} K. Murali, M. Dandu, K. Watanabe, T. Taniguchi, and K. Majumdar, ``Accurate extraction of Schottky barrier height and universality of Fermi level de-pinning of van der Waals contacts,'' \emph{Adv. Funct. Mater.}, vol.~31, 2021, Art. no.~2010513, doi: 10.1002/adfm.202010513.
+\bibitem{jawa2025} H. Jawa \emph{et al.}, ``Interface trap states induced underestimation of Schottky barrier height in metal--MX$_2$ junctions,'' \emph{npj 2D Mater. Appl.}, vol.~9, 2025, Art. no.~55, doi: 10.1038/s41699-025-00576-y.
+\bibitem{mikolajick2022} T. Mikolajick \emph{et al.}, ``Reconfigurable field effect transistors: A technology enablers perspective,'' \emph{Solid-State Electron.}, vol.~194, 2022, Art. no.~108381, doi: 10.1016/j.sse.2022.108381.
+\bibitem{das2014} S. Das, W. Zhang, M. Demarteau, A. Hoffmann, M. Dubey, and A. Roelofs, ``Tunable transport gap in phosphorene,'' \emph{Nano Lett.}, vol.~14, pp.~5733--5739, 2014, doi: 10.1021/nl5025535.
+\bibitem{park2020} S. Park \emph{et al.}, ``Band gap estimation of multilayer 2D semiconductor channels using thin graphite contact,'' 2020, \emph{arXiv:2003.01939}.
+\bibitem{yan2017} S. Yan, Z. Xie, J. Chen, T. Taniguchi, and K. Watanabe, ``Electrically tunable energy bandgap in dual-gated ultra-thin black phosphorus field effect transistors,'' \emph{Chin. Phys. Lett.}, vol.~34, no.~4, 2017, Art. no.~047304, doi: 10.1088/0256-307X/34/4/047304.
+\bibitem{tolman1920} R. C. Tolman, ``Statistical mechanics applied to chemical kinetics,'' \emph{J. Amer. Chem. Soc.}, vol.~42, pp.~2506--2528, 1920.
+\bibitem{truhlar1978} D. G. Truhlar, ``Interpretation of the activation energy,'' \emph{J. Chem. Educ.}, vol.~55, p.~309, 1978.
+\bibitem{full} A. Ghavami, ``When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs (full paper),'' 2026. [Online]. Available: \url{https://github.com/Armanghavami/schottky-barrier-audit}
+\bibitem{auth1997} C. P. Auth and J. D. Plummer, ``Scaling theory for cylindrical, fully-depleted, surrounding-gate MOSFET's,'' \emph{IEEE Electron Device Lett.}, vol.~18, pp.~74--76, 1997.
+\bibitem{ghosh2025} S. Ghosh \emph{et al.}, ``High-performance silicon nanowire reconfigurable field effect transistors using flash lamp annealing,'' \emph{ACS Appl. Electron. Mater.}, vol.~7, pp.~2284--2297, 2025, doi: 10.1021/acsaelm.4c01896.
+\bibitem{wang2016} F. Wang \emph{et al.}, ``Strong electrically tunable MoTe$_2$/graphene van der Waals heterostructures for high-performance electronic and optoelectronic devices,'' \emph{Appl. Phys. Lett.}, vol.~109, 2016, Art. no.~193111, doi: 10.1063/1.4967232.
+\bibitem{behrle2025} R. Behrle, A. Pacheco-Sanchez, S. Barth, W. M. Weber, and M. Sistani, ``Thermionic injection analysis in germanium nanowire Schottky junction FETs by means of 1D and 3D extraction methods,'' \emph{Nanoscale Adv.}, vol.~7, pp.~2266--2271, 2025, doi: 10.1039/D4NA00957F.
+\bibitem{behrle2024} R. Behrle, ``Exploration of charge carrier transport in Si and Ge based Schottky barrier field-effect transistors,'' Ph.D. dissertation, TU Wien, Vienna, Austria, 2024, hdl: 20.500.12708/205891.
+\bibitem{penumatcha2015} A. V. Penumatcha, R. B. Salazar, and J. Appenzeller, ``Analysing black phosphorus transistors using an analytic Schottky barrier MOSFET model,'' \emph{Nature Commun.}, vol.~6, 2015, Art. no.~8948.
+\bibitem{pacheco2022} A. Pacheco-Sanchez, Q. Torrent, and D. Jim\'enez, ``Schottky-like barrier characterization of field-effect transistors with multiple quasi-ballistic channels,'' \emph{J. Appl. Phys.}, vol.~132, 2022, Art. no.~024501, doi: 10.1063/5.0091077.
+\bibitem{zhou2023} Y. Zhou, L. Tong, Z. Chen, L. Tao, Y. Pang, and J.-B. Xu, ``Contact-engineered reconfigurable two-dimensional Schottky junction field-effect transistor with low leakage currents,'' \emph{Nature Commun.}, vol.~14, 2023, Art. no.~4270, doi: 10.1038/s41467-023-39705-w.
+\bibitem{wang2019} J. Wang \emph{et al.}, ``Controlling injection barriers for ambipolar 2D semiconductors via quasi-van der Waals contacts,'' \emph{Adv. Sci.}, vol.~6, 2019, Art. no.~1801841, doi: 10.1002/advs.201801841.
+\bibitem{pradhan2018} N. R. Pradhan \emph{et al.}, ``Phase modulators based on high mobility ambipolar ReSe$_2$ field-effect transistors,'' \emph{Sci. Rep.}, vol.~8, 2018, Art. no.~12745, doi: 10.1038/s41598-018-30969-7.
+\bibitem{mleczko2019} M. J. Mleczko \emph{et al.}, ``Contact engineering high-performance n-type MoTe$_2$ transistors,'' \emph{Nano Lett.}, vol.~19, pp.~6352--6362, 2019, doi: 10.1021/acs.nanolett.9b02497.
+\bibitem{jang2022} J. Jang \emph{et al.}, ``Fermi-level pinning-free WSe$_2$ transistors via 2D van der Waals metal contacts and their circuits,'' \emph{Adv. Mater.}, vol.~34, 2022, Art. no.~2109899, doi: 10.1002/adma.202109899.
+\bibitem{tunga2023} A. Tunga, Z. Zhao, A. Shukla, W. Zhu, and S. Rakheja, ``Physics-based modeling and validation of 2D Schottky barrier field-effect transistors,'' 2023, \emph{arXiv:2307.04851}.
+\bibitem{niu2025} C. Niu \emph{et al.}, ``Ultralow voltage operation of p- and n-FETs enabled by self-formed gate dielectric and metal contacts on 2D tellurium,'' \emph{Adv. Mater.}, vol.~37, 2025, Art. no.~2418142, doi: 10.1002/adma.202418142.
+\bibitem{gangavarapu2017} P. R. Y. Gangavarapu, P. C. Lokesh, K. N. Bhat, and A. K. Naik, ``Graphene electrodes as barrier-free contacts for carbon nanotube field-effect transistors,'' \emph{IEEE Trans. Electron Devices}, vol.~64, p.~4335, 2017.
+\bibitem{wang2018} C.-H. Wang \emph{et al.}, ``Unipolar n-type black phosphorus transistors with low work function contacts,'' \emph{Nano Lett.}, vol.~18, 2018, doi: 10.1021/acs.nanolett.7b05192.
+\bibitem{jeon2015} D.-Y. Jeon \emph{et al.}, ``Scaling and graphical transport-map analysis of ambipolar Schottky-barrier thin-film transistors based on a parallel array of Si nanowires,'' \emph{Nano Lett.}, vol.~15, p.~4578, 2015, doi: 10.1021/acs.nanolett.5b01188.
+\bibitem{jeon2017} D.-Y. Jeon \emph{et al.}, ``In-depth electrical characterization of carrier transport in ambipolar Si-NW Schottky-barrier FETs,'' in \emph{Proc. 47th Eur. Solid-State Device Res. Conf. (ESSDERC)}, 2017, doi: 10.1109/ESSDERC.2017.8066652.
+\bibitem{behrle2021} R. Behrle, ``Ge-based reconfigurable transistors: A platform enabling negative differential resistance,'' M.S. thesis, TU Wien, Vienna, Austria, 2021, hdl: 20.500.12708/18130.
+\bibitem{afanasev2014} V. V. Afanas'ev, \emph{Internal Photoemission Spectroscopy: Fundamentals and Recent Advances}, 2nd ed. Amsterdam, The Netherlands: Elsevier, 2014.
+\bibitem{sistani2020} M. Sistani \emph{et al.}, ``Plasmon-driven hot electron transfer at atomically sharp metal-semiconductor nanojunctions,'' \emph{ACS Photon.}, vol.~7, pp.~1642--1648, 2020, doi: 10.1021/acsphotonics.0c00557.
+\bibitem{tu1981} K. N. Tu, R. D. Thompson, and B.-Y. Tsaur, ``Low Schottky barrier of rare-earth silicide on n-Si,'' \emph{Appl. Phys. Lett.}, vol.~38, no.~8, pp.~626--628, 1981, doi: 10.1063/1.92457.
+\bibitem{duboz1989} J.-Y. Duboz, P. A. Badoz, F. Arnaud d'Avitaya, and J. A. Chroboczek, ``Electronic transport properties of epitaxial erbium silicide/silicon heterostructures,'' \emph{Appl. Phys. Lett.}, vol.~55, no.~1, pp.~84--86, 1989, doi: 10.1063/1.102392.
+\bibitem{tsaur1990} B.-Y. Tsaur, J. P. Mattia, and C. K. Chen, ``Hydrogen annealing of PtSi--Si Schottky barrier contacts,'' \emph{Appl. Phys. Lett.}, vol.~57, no.~11, pp.~1111--1113, 1990, doi: 10.1063/1.103507.
+\bibitem{erlesand1994} U. Erlesand and M. \"Ostling, ``Properties of iron silicide contacts to n- and p-type silicon,'' \emph{Phys. Scr.}, vol.~T54, pp.~300--304, 1994, doi: 10.1088/0031-8949/1994/T54/072.
+\bibitem{jun2011} M. Jun, Y.-S. Park, Y. Hyun, S.-J. Choi, T. Zyung, and M. Jang, ``Electrical characterization of n/p-type nickel silicide/silicon junctions by Sb segregation,'' \emph{J. Nanosci. Nanotechnol.}, vol.~11, no.~8, pp.~7339--7342, 2011, doi: 10.1166/jnn.2011.4851.
+\bibitem{iyota2011} M. Iyota, K. Yamamoto, D. Wang, H. Yang, and H. Nakashima, ``Ohmic contact formation on n-type Ge by direct deposition of TiN,'' \emph{Appl. Phys. Lett.}, vol.~98, no.~19, 2011, Art. no.~192108, doi: 10.1063/1.3590711.
+\bibitem{graham2012} A. P. Graham \emph{et al.}, ``An investigation of the electrical properties of the interface between pyrolytic carbon and silicon for Schottky diode applications,'' \emph{J. Appl. Phys.}, vol.~111, no.~12, 2012, Art. no.~124511, doi: 10.1063/1.4725429.
+\bibitem{mohammed2012} M. Mohammed, Z. Li, J. Cui, and T.-P. Chen, ``Junction investigation of graphene/silicon Schottky diodes,'' \emph{Nanoscale Res. Lett.}, vol.~7, 2012, Art. no.~302, doi: 10.1186/1556-276X-7-302.
+\bibitem{durcan2014} C. Durcan, R. Balsano, and V. P. LaBella, ``Nanoscale mapping of the W/Si(001) Schottky barrier,'' \emph{J. Appl. Phys.}, vol.~116, no.~2, 2014, Art. no.~023705, doi: 10.1063/1.4889851.
+\bibitem{maeda2026} T. Maeda \emph{et al.}, ``Temperature-dependent reconstruction of the Ge band gap from electron and hole Schottky barrier heights at ICO:H/Ge interfaces,'' \emph{Jpn. J. Appl. Phys.}, vol.~65, 2026, Art. no.~228002, doi: 10.35848/1347-4065/aec300.
+\bibitem{hutin2008} L. Hutin \emph{et al.}, ``Schottky barrier height extraction in ohmic regime: Contacts on fully-processed 200mm GeOI substrates,'' \emph{ECS Trans.}, vol.~16, no.~10, pp.~755--765, 2008, doi: 10.1149/1.2986835.
+\end{thebibliography}
+
+\end{document}
