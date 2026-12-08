@@ -15,6 +15,7 @@ we could find, the papers that report it, and everything needed to rerun each nu
 | **[Short version (6 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier_short.pdf)** | For reading quickly: the finding, the rule, the audit with its positive control, and the measurements that would settle the open case. Start here. |
 | **[Full paper (47 pages)](paper/Ghavami_2026_activation_energy_Schottky_barrier.pdf)** | The complete paper: all derivations, every audited pair and control pair, the validation against exact quantum transport and the full Al/Ge analysis. |
 | [Pair calculator](web/barrier-pair-check.html) | A one-page calculator for the barrier sum. Download the file and open it in a browser. |
+| [Follow-up paper](https://github.com/Armanghavami/rfet-half-band-gap-ceiling) | *Half a Band Gap*: what the band-gap sum means for the drive of doping-free reconfigurable transistors (separate repository). |
 
 ## Main results
 
