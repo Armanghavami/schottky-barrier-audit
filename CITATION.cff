@@ -7,6 +7,7 @@ authors:
     given-names: Arman
     affiliation: "Independent researcher, Vienna, Austria"
 version: 1.1.0
+doi: "10.5281/zenodo.24976619"
 date-released: 2026-12-08
 license:
   - MIT
@@ -27,4 +28,5 @@ preferred-citation:
       given-names: Arman
       affiliation: "Independent researcher, Vienna, Austria"
   year: 2026
+  doi: "10.5281/zenodo.24976619"
   notes: "Preprint (full paper), with a short version for quick reading."

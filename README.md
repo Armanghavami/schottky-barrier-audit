@@ -1,6 +1,6 @@
 # When is an activation energy a Schottky barrier?
 
-**A band-gap test for published barrier pairs** · Arman Ghavami, 2026
+**A band-gap test for published barrier pairs** · Arman Ghavami, 2026 · Preprint, doi: [10.5281/zenodo.24976619](https://doi.org/10.5281/zenodo.24976619)
 
 Schottky barriers in nanowire and 2D transistors are usually read from Arrhenius plots: the current is measured at
 several temperatures, and the activation energy at the gate voltage taken as flat band is reported as the barrier.
