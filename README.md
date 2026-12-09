@@ -1,6 +1,8 @@
-# When is an activation energy a Schottky barrier?
+# When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs
 
-**A band-gap test for published barrier pairs** · Arman Ghavami, 2026 · Preprint, doi: [10.5281/zenodo.24976619](https://doi.org/10.5281/zenodo.24976619)
+Arman Ghavami, 2026 · Preprint, doi: [10.5281/zenodo.24976619](https://doi.org/10.5281/zenodo.24976619)
+
+*Keywords: Schottky barrier height, activation energy, Arrhenius extraction, flat band, band gap sum, nanowire transistor, Al/Ge, 2D semiconductors, carbon nanotubes, tunnelling, reconfigurable FET (RFET), Schottky barrier FET*
 
 Schottky barriers in nanowire and 2D transistors are usually read from Arrhenius plots: the current is measured at
 several temperatures, and the activation energy at the gate voltage taken as flat band is reported as the barrier.
@@ -112,6 +114,7 @@ where it appears in your paper. Corrections will be credited and the counts upda
   author       = {Arman Ghavami},
   title        = {When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs},
   year         = {2026},
+  doi          = {10.5281/zenodo.24976619},
   howpublished = {\url{https://github.com/Armanghavami/schottky-barrier-audit}},
   note         = {Preprint, version 13, with a short version}
 }
